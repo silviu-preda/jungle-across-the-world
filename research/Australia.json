@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-11-23-au-113-midnight-spinnaz",
+  "revision": "2026-12-01-au-114-post-pr47-listening-batch",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -794,6 +794,24 @@
       "city": "Sydney / Eora",
       "status": "qualified",
       "detail": "Sydney jungle/hardcore rave collective, documented since 2024. Owner accepted Early Cuts (001) (2026) as a full hardcore–jungle crossover release; Distortion explicitly qualifies as jungle. Owner identified FLOGA as producer of Distortion. Individual members' other production credits remain unverified. A label/imprint launch was announced but a subsequent established standalone label operation is unverified."
+    },
+    {
+      "name": "Replicant Records",
+      "city": "Melbourne (reported)",
+      "status": "contextual",
+      "detail": "Jungle Rumble – Quero Café EP rejected by owner's listening; no jungle qualification established."
+    },
+    {
+      "name": "Voodoobreaks",
+      "city": "Brisbane (historical scene)",
+      "status": "listening_required",
+      "detail": "Synetik / Mode – The Inner Workings (2000) not currently listenable for owner; do not infer rejection or genre qualification."
+    },
+    {
+      "name": "Arythmetek",
+      "city": "Sydney (reported)",
+      "status": "contextual",
+      "detail": "Grumblemorph – Jungle Punk's Not Dead rejected by owner; broader label catalogue not thereby excluded."
     }
   ],
   "listening": [
@@ -2508,6 +2526,42 @@
       "release": "Midnight Spinnaz – Early Cuts (001) (2026; whole release, especially Distortion)",
       "status": "qualified",
       "verdict": "Owner 2026-11-23: 'Distortion is jungle; i mean, the whole release is a hardcore-jungle sound'. Owner subsequently specified 'Floga' when asked who produced Distortion. Qualifies entire release as hardcore–jungle; Distortion explicitly jungle. Do not attribute other tracks individually without credits."
+    },
+    {
+      "label": "Replicant Records",
+      "release": "Jungle Rumble – Quero Café EP (2025)",
+      "status": "excluded",
+      "verdict": "Owner 2026-11-23: 'nope'. Not jungle; no repeat listening."
+    },
+    {
+      "label": "Sunset Grid (artist connection; label status unverified)",
+      "release": "bluescreen – Extraction (2026)",
+      "status": "contextual",
+      "verdict": "Owner 2026-11-23: 'it's dnb more than jungle'. Insufficient jungle evidence to qualify artist."
+    },
+    {
+      "label": "Voodoobreaks (historical Brisbane scene)",
+      "release": "Synetik / Mode – The Inner Workings (2000)",
+      "status": "listening_required",
+      "verdict": "Owner 2026-11-23: cannot find a listening version. Deferred as inaccessible, not rejected."
+    },
+    {
+      "label": "self-released (label unverified)",
+      "release": "SNAX – FLASHBACK (2024)",
+      "status": "excluded",
+      "verdict": "Owner 2026-11-23: 'it's not jungle'. No repeat listening."
+    },
+    {
+      "label": "Mongrel Audio (label not established)",
+      "release": "Mongrel Audio – Only feat. Buju Banton (NiN Remix) (2012)",
+      "status": "qualified",
+      "verdict": "Owner 2026-11-23: 'i'm not 100% sure; it's got that amen there....let's put it in'. Accepted provisionally as borderline jungle, not unequivocally jungle; independently assess artist's Melbourne activity."
+    },
+    {
+      "label": "Arythmetek",
+      "release": "Grumblemorph – Jungle Punk's Not Dead (Punky Jungle Tekno Party, 2024)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-01: 'this is not jungle'. No jungle qualification from this track; no repeat listening."
     }
   ],
   "artist_provenance": [
@@ -3164,6 +3218,30 @@
       "location": "Sydney jungle collective activity documented; residence not independently established",
       "status": "qualified",
       "notes": "Founding member of Midnight Spinnaz (Luka, per collective profile). Owner 2026-11-23 identified FLOGA as producer of Distortion on Early Cuts (001), and explicitly qualified Distortion as jungle. Individual artist qualifying Australian scene activity rests on Sydney collective activity plus owner-provided track credit; independent published production credit still desirable."
+    },
+    {
+      "name": "bluescreen",
+      "location": "Brisbane (reported)",
+      "status": "contextual",
+      "notes": "Extraction (2026) judged predominantly DnB rather than jungle; no jungle artist qualification."
+    },
+    {
+      "name": "SNAX",
+      "location": "Perth (reported)",
+      "status": "contextual",
+      "notes": "FLASHBACK (2024) explicitly rejected for jungle by owner."
+    },
+    {
+      "name": "Mongrel Audio",
+      "location": "Melbourne (reported; independent Australian-scene evidence to verify)",
+      "status": "provenance_required",
+      "notes": "Owner accepted borderline jungle through Only feat. Buju Banton (NiN Remix) (2012), citing Amen break; confirm independent qualifying Melbourne production and remix credits before firm Australian allocation."
+    },
+    {
+      "name": "Grumblemorph / Peter Strong",
+      "location": "Sydney (reported)",
+      "status": "contextual",
+      "notes": "Jungle Punk's Not Dead (2024) explicitly rejected for jungle; no qualification established through this track."
     }
   ],
   "open_tasks": [
@@ -3184,6 +3262,7 @@
     "2026-11-20 reconciliation: recovered six omitted 2026-11-18 decisions from conversations (Near Edge, ATHROTAXIS, crack_lips, FAN CLUB, Isle of Jura and Uncomfortable Beats); Isle of Jura was screened without audition and must not be represented as an ear-tested verdict. Whole Phflak Tamashī release accepted by owner. Limited to these confirmed conversations; not an exhaustive history audit.",
     "2026-11-18 historical listening reconciliation: Unwell – Embers (borderline jungle/DnB, contextual) and Noneohone – Knew It All Along (rejected) recovered from earlier conversation and recorded. Other November 18 verdicts checked against active ledger. This audit covers recovered conversation context, not a guaranteed exhaustive transcript.",
     "Post-PR45 batch: Run Track qualified via Murda (International rejected), Repeat Concrete qualified narrowly via entirety of Hugh B Optiflexing; do not re-audition either release. Verify both Run Track artists' independent geography. Other auditions and deferrals recorded in the listening ledger.",
-    "Midnight Spinnaz: find publicly accessible release credits for FLOGA – Distortion and for other tracks on Early Cuts (001). FLOGA attribution was supplied directly by owner on 2026-11-23. Announced imprint launch not yet independently verified. Do not re-audition completed release."
+    "Midnight Spinnaz: find publicly accessible release credits for FLOGA – Distortion and for other tracks on Early Cuts (001). FLOGA attribution was supplied directly by owner on 2026-11-23. Announced imprint launch not yet independently verified. Do not re-audition completed release.",
+    "Post-PR47 uncommitted listening batch: Replicant/Jungle Rumble and SNAX rejected; bluescreen contextual; Synetik/Mode audio inaccessible and deferred; Grumblemorph Jungle Punk's Not Dead rejected. Mongrel Audio's NiN Remix accepted as borderline jungle; verify independently sourced artist provenance and published credits. Avoid repeating completed listening."
   ]
 }
