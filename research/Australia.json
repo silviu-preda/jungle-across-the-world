@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-01-au-114-post-pr47-listening-batch",
+  "revision": "2026-12-01-au-115-xna-qualified",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -812,6 +812,12 @@
       "city": "Sydney (reported)",
       "status": "contextual",
       "detail": "Grumblemorph – Jungle Punk's Not Dead rejected by owner; broader label catalogue not thereby excluded."
+    },
+    {
+      "name": "Soul Has No Tempo",
+      "city": "Brisbane (label operation independently reported; recheck as necessary)",
+      "status": "contextual",
+      "detail": "Miss Kaninna – Pinnacle Bitch (Turbo Chook Remix) (KANINNA REMIXES, 2026) was rejected for jungle by owner on 2026-12-01; no jungle qualification established by this track."
     }
   ],
   "listening": [
@@ -2562,6 +2568,26 @@
       "release": "Grumblemorph – Jungle Punk's Not Dead (Punky Jungle Tekno Party, 2024)",
       "status": "excluded",
       "verdict": "Owner 2026-12-01: 'this is not jungle'. No jungle qualification from this track; no repeat listening."
+    },
+    {
+      "label": "Soul Has No Tempo",
+      "release": "Miss Kaninna – Pinnacle Bitch (Turbo Chook Remix) (KANINNA REMIXES, 2026)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-01: 'not jungle, move on; crap tune'. Rejected for jungle; do not reassign."
+    },
+    {
+      "label": "XNA (self-released; no distinct imprint verified)",
+      "release": "XNA – All They Shared (KETTAMA Jungle Flip) (2026)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-01 explicitly affirmed: 'it is jungle; both the Erikah Badu remix and the one you recommended'. This track is jungle. Earlier owner described XNA as 'quite good'.",
+      "url": "https://xnamusic.bandcamp.com/track/xna-all-they-shared-kettama-jungle-flip"
+    },
+    {
+      "label": "XNA (self-released; no distinct imprint verified)",
+      "release": "Erykah Badu – Afro Blue (XNA's Jungle Edit) (2026)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-01 explicitly affirmed that this edit is jungle; broader judgement: 'XNA is very jungle across releases'. This is an owner judgement about catalogue orientation, not a track-by-track certification.",
+      "url": "https://xnamusic.bandcamp.com/"
     }
   ],
   "artist_provenance": [
@@ -3242,6 +3268,18 @@
       "location": "Sydney (reported)",
       "status": "contextual",
       "notes": "Jungle Punk's Not Dead (2024) explicitly rejected for jungle; no qualification established through this track."
+    },
+    {
+      "name": "XNA",
+      "location": "Brisbane, Australia",
+      "status": "qualified",
+      "notes": "Brisbane location stated on the artist's Bandcamp. Owner explicitly qualified XNA – All They Shared (KETTAMA Jungle Flip) and Erykah Badu – Afro Blue (XNA's Jungle Edit) as jungle on 2026-12-01, and assessed broader XNA releases as strongly jungle-oriented. Two tested tracks suffice for Australian artist qualification; not every untested release is individually qualified. Own Bandcamp/self-released; no distinct Australian label proven."
+    },
+    {
+      "name": "Turbo Chook / Allan McConnell",
+      "location": "Melbourne (reported; independent verification pending)",
+      "status": "contextual",
+      "notes": "2026 remix of Miss Kaninna – Pinnacle Bitch on Brisbane Soul Has No Tempo judged not jungle by owner. No jungle artist qualification on this evidence alone; no assumption about other tracks."
     }
   ],
   "open_tasks": [
@@ -3263,6 +3301,7 @@
     "2026-11-18 historical listening reconciliation: Unwell – Embers (borderline jungle/DnB, contextual) and Noneohone – Knew It All Along (rejected) recovered from earlier conversation and recorded. Other November 18 verdicts checked against active ledger. This audit covers recovered conversation context, not a guaranteed exhaustive transcript.",
     "Post-PR45 batch: Run Track qualified via Murda (International rejected), Repeat Concrete qualified narrowly via entirety of Hugh B Optiflexing; do not re-audition either release. Verify both Run Track artists' independent geography. Other auditions and deferrals recorded in the listening ledger.",
     "Midnight Spinnaz: find publicly accessible release credits for FLOGA – Distortion and for other tracks on Early Cuts (001). FLOGA attribution was supplied directly by owner on 2026-11-23. Announced imprint launch not yet independently verified. Do not re-audition completed release.",
-    "Post-PR47 uncommitted listening batch: Replicant/Jungle Rumble and SNAX rejected; bluescreen contextual; Synetik/Mode audio inaccessible and deferred; Grumblemorph Jungle Punk's Not Dead rejected. Mongrel Audio's NiN Remix accepted as borderline jungle; verify independently sourced artist provenance and published credits. Avoid repeating completed listening."
+    "Post-PR47 uncommitted listening batch: Replicant/Jungle Rumble and SNAX rejected; bluescreen contextual; Synetik/Mode audio inaccessible and deferred; Grumblemorph Jungle Punk's Not Dead rejected. Mongrel Audio's NiN Remix accepted as borderline jungle; verify independently sourced artist provenance and published credits. Avoid repeating completed listening.",
+    "2026-12-01: XNA qualifies as Brisbane jungle artist through two owner-auditioned tracks (All They Shared; Afro Blue jungle edit). Self-releases only; no label allocation inferred. Turbo Chook Pinnacle Bitch remix rejected for jungle. No repeat listening needed for either XNA track."
   ]
 }
