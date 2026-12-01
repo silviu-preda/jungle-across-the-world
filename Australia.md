@@ -392,6 +392,14 @@ The wider Animalia catalogue was screened without another sufficiently specific 
 
 ### Brisbane
 
+#### XNA — self-released jungle edits
+
+**Relevant activity:** 2026 (verified jungle releases)  
+**Location:** Brisbane, Australia  
+**Role:** Qualifying jungle artist (self-released; no distinct label verified)
+
+XNA's own [Bandcamp profile](https://xnamusic.bandcamp.com/) identifies Brisbane as the production base. The owner independently accepted **[All They Shared (KETTAMA Jungle Flip)](https://xnamusic.bandcamp.com/track/xna-all-they-shared-kettama-jungle-flip)** (January 2026) and **Erykah Badu – Afro Blue (XNA's Jungle Edit)** (September 2026) as jungle. The owner also considers XNA's wider output strongly jungle-oriented; this does not establish a verdict for every untested edit. These two pieces of representative listening qualify XNA as an Australian artist without inventing a separate label operation.
+
 #### Mutant Joe — cross-label activity
 
 **Documented qualifying evidence:** 2019 onward  
