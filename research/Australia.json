@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-01-au-115-xna-qualified",
+  "revision": "2026-12-02-au-116-silkxs-lesbianism",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -818,6 +818,13 @@
       "city": "Brisbane (label operation independently reported; recheck as necessary)",
       "status": "contextual",
       "detail": "Miss Kaninna – Pinnacle Bitch (Turbo Chook Remix) (KANINNA REMIXES, 2026) was rejected for jungle by owner on 2026-12-01; no jungle qualification established by this track."
+    },
+    {
+      "name": "silkXS",
+      "city": "Sydney / Eora",
+      "status": "qualified",
+      "detail": "Local Sydney imprint and party network; Rydeen & SOVBLKPSSY DONT TELL ANYONE (SXS001, 2026) independently published through it. Owner 2026-12-02 accepted track LESBIANISM as jungle, qualifying label through local production. Previously linked to local Rydeen and SOVBLKPSSY activity.",
+      "url": "https://sovblkpssy.bandcamp.com/album/dont-tell-anyone"
     }
   ],
   "listening": [
@@ -2588,6 +2595,13 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-01 explicitly affirmed that this edit is jungle; broader judgement: 'XNA is very jungle across releases'. This is an owner judgement about catalogue orientation, not a track-by-track certification.",
       "url": "https://xnamusic.bandcamp.com/"
+    },
+    {
+      "label": "silkXS",
+      "release": "Rydeen & SOVBLKPSSY – LESBIANISM (DONT TELL ANYONE, SXS001, 2026)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-02: 'yes, this goes in'. Explicit acceptance as jungle, following one-track listening recommendation. The duo's Sydney production and silkXS label credits independently documented.",
+      "url": "https://sovblkpssy.bandcamp.com/album/dont-tell-anyone"
     }
   ],
   "artist_provenance": [
@@ -3280,6 +3294,20 @@
       "location": "Melbourne (reported; independent verification pending)",
       "status": "contextual",
       "notes": "2026 remix of Miss Kaninna – Pinnacle Bitch on Brisbane Soul Has No Tempo judged not jungle by owner. No jungle artist qualification on this evidence alone; no assumption about other tracks."
+    },
+    {
+      "name": "Rydeen",
+      "location": "Sydney / Eora",
+      "status": "qualified",
+      "notes": "Sydney-based producer, DJ and FBi Radio host. Co-wrote/co-produced LESBIANISM with SOVBLKPSSY on DONT TELL ANYONE (SXS001, silkXS, 2026); owner explicitly accepts track as jungle (2026-12-02). Label and production geography independently credited. Earlier releases do not require retesting.",
+      "url": "https://rydeenrydeen.bandcamp.com/album/dont-tell-anyone"
+    },
+    {
+      "name": "SOVBLKPSSY",
+      "location": "Sydney / Eora (recording and scene activity verified)",
+      "status": "qualified",
+      "notes": "Co-wrote/co-produced LESBIANISM with Rydeen in Sydney on DONT TELL ANYONE (SXS001, silkXS, 2026); owner accepted jungle (2026-12-02). Participates in local silkXS nightlife and FBi scene. Do not conflate artist with Rydeen or assume untested solo releases qualify individually.",
+      "url": "https://sovblkpssy.bandcamp.com/album/dont-tell-anyone"
     }
   ],
   "open_tasks": [
@@ -3302,6 +3330,7 @@
     "Post-PR45 batch: Run Track qualified via Murda (International rejected), Repeat Concrete qualified narrowly via entirety of Hugh B Optiflexing; do not re-audition either release. Verify both Run Track artists' independent geography. Other auditions and deferrals recorded in the listening ledger.",
     "Midnight Spinnaz: find publicly accessible release credits for FLOGA – Distortion and for other tracks on Early Cuts (001). FLOGA attribution was supplied directly by owner on 2026-11-23. Announced imprint launch not yet independently verified. Do not re-audition completed release.",
     "Post-PR47 uncommitted listening batch: Replicant/Jungle Rumble and SNAX rejected; bluescreen contextual; Synetik/Mode audio inaccessible and deferred; Grumblemorph Jungle Punk's Not Dead rejected. Mongrel Audio's NiN Remix accepted as borderline jungle; verify independently sourced artist provenance and published credits. Avoid repeating completed listening.",
-    "2026-12-01: XNA qualifies as Brisbane jungle artist through two owner-auditioned tracks (All They Shared; Afro Blue jungle edit). Self-releases only; no label allocation inferred. Turbo Chook Pinnacle Bitch remix rejected for jungle. No repeat listening needed for either XNA track."
+    "2026-12-01: XNA qualifies as Brisbane jungle artist through two owner-auditioned tracks (All They Shared; Afro Blue jungle edit). Self-releases only; no label allocation inferred. Turbo Chook Pinnacle Bitch remix rejected for jungle. No repeat listening needed for either XNA track.",
+    "silkXS and both Rydeen/SOVBLKPSSY qualified via LESBIANISM (2026); stop when representative evidence established. No duplicate listening of DONT TELL ANYONE to reconfirm jungle. Local Sydney production and imprint confirmed from release credits."
   ]
 }
