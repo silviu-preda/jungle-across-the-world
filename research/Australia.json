@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-02-au-116-silkxs-lesbianism",
+  "revision": "2026-12-02-au-117-elina-killa-instinct",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2602,6 +2602,13 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-02: 'yes, this goes in'. Explicit acceptance as jungle, following one-track listening recommendation. The duo's Sydney production and silkXS label credits independently documented.",
       "url": "https://sovblkpssy.bandcamp.com/album/dont-tell-anyone"
+    },
+    {
+      "label": "ELINA (self-released; distinct label unverified)",
+      "release": "ELINA – Killa Instinct (2026)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-02: 'this is v good, and jungle'. Positive quality reaction and explicit jungle qualification. Artist Bandcamp identifies Sydney, Australia.",
+      "url": "https://elinaxo.bandcamp.com/track/killa-instinct"
     }
   ],
   "artist_provenance": [
@@ -3308,6 +3315,12 @@
       "status": "qualified",
       "notes": "Co-wrote/co-produced LESBIANISM with Rydeen in Sydney on DONT TELL ANYONE (SXS001, silkXS, 2026); owner accepted jungle (2026-12-02). Participates in local silkXS nightlife and FBi scene. Do not conflate artist with Rydeen or assume untested solo releases qualify individually.",
       "url": "https://sovblkpssy.bandcamp.com/album/dont-tell-anyone"
+    },
+    {
+      "name": "ELINA",
+      "location": "Sydney, Australia (artist Bandcamp)",
+      "status": "qualified",
+      "notes": "Sydney-based independent producer. Killa Instinct (self-released 6 Nov 2026) directly accepted by owner 2026-12-02 as 'v good, and jungle'; one independently located Australian artist and accepted jungle production is sufficient. Do not assign other releases solely to reconfirm artist qualification."
     }
   ],
   "open_tasks": [
@@ -3331,6 +3344,7 @@
     "Midnight Spinnaz: find publicly accessible release credits for FLOGA – Distortion and for other tracks on Early Cuts (001). FLOGA attribution was supplied directly by owner on 2026-11-23. Announced imprint launch not yet independently verified. Do not re-audition completed release.",
     "Post-PR47 uncommitted listening batch: Replicant/Jungle Rumble and SNAX rejected; bluescreen contextual; Synetik/Mode audio inaccessible and deferred; Grumblemorph Jungle Punk's Not Dead rejected. Mongrel Audio's NiN Remix accepted as borderline jungle; verify independently sourced artist provenance and published credits. Avoid repeating completed listening.",
     "2026-12-01: XNA qualifies as Brisbane jungle artist through two owner-auditioned tracks (All They Shared; Afro Blue jungle edit). Self-releases only; no label allocation inferred. Turbo Chook Pinnacle Bitch remix rejected for jungle. No repeat listening needed for either XNA track.",
-    "silkXS and both Rydeen/SOVBLKPSSY qualified via LESBIANISM (2026); stop when representative evidence established. No duplicate listening of DONT TELL ANYONE to reconfirm jungle. Local Sydney production and imprint confirmed from release credits."
+    "silkXS and both Rydeen/SOVBLKPSSY qualified via LESBIANISM (2026); stop when representative evidence established. No duplicate listening of DONT TELL ANYONE to reconfirm jungle. Local Sydney production and imprint confirmed from release credits.",
+    "ELINA qualifies as Sydney jungle artist via owner-accepted Killa Instinct (6 Nov 2026), location from her artist Bandcamp. Self-released: do not invent a label or reassign catalogue listening to reconfirm qualification."
   ]
 }
