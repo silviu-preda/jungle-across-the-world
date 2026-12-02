@@ -40,6 +40,14 @@ Iridium 77 qualifies through **Overcast – *Wolfe*** on *IR77-1000* (2025). *Co
 
 ### Sydney
 
+#### ELINA — Sydney jungle producer
+
+**Documented jungle activity:** 2026  
+**Location:** Sydney, Australia (artist Bandcamp)  
+**Role:** Qualifying independent jungle artist; no separate record label established
+
+[ELINA](https://elinaxo.bandcamp.com/track/killa-instinct) released *Killa Instinct* on 6 November 2026. The owner listened on 2 December and explicitly accepted it as jungle, describing it as "v good". The artist's Bandcamp identifies Sydney as the location. This constitutes representative evidence for an Australian jungle artist entry; other ELINA releases are not automatically qualified by this verdict.
+
 #### silkXS — Rydeen & SOVBLKPSSY
 
 **Relevant jungle activity:** 2026  
