@@ -40,6 +40,16 @@ Iridium 77 qualifies through **Overcast – *Wolfe*** on *IR77-1000* (2025). *Co
 
 ### Sydney
 
+#### silkXS — Rydeen & SOVBLKPSSY
+
+**Relevant jungle activity:** 2026  
+**Location:** Sydney / Eora  
+**Role:** Qualifying local label and two jungle-producing artists
+
+**silkXS** is a Sydney imprint and local nightlife project. **Rydeen** and **SOVBLKPSSY** jointly produced *DONT TELL ANYONE* (SXS001, 30 June 2026), with the record explicitly credited as written and produced on Gadigal and Wangal land. The owner listened to **LESBIANISM** and accepted it as jungle on 2 December 2026. This supplies direct, locally produced qualifying evidence for the two artists and their label; the surrounding EP's club, bass and drum-and-bass crossovers do not thereby become automatically classified as jungle. Independent scene corroboration includes Rydeen's Sydney FBi Radio work and local shows involving both artists.
+
+**Sources:** [Release and credits](https://sovblkpssy.bandcamp.com/album/dont-tell-anyone); [Rydeen profile](https://rydeenrydeen.bandcamp.com/album/dont-tell-anyone); [Club 77 interview](https://www.club77.com.au/news/rydeen-in-conversation-with-johnny-lieu); [Mixmag Australia interview](https://mixmag.net.au/index.php/feature/sovblkpssy-rydeens-mutant-manifesto-dont-tell-anyone).
+
 #### Midnight Spinnaz — Sydney / Eora
 
 **Documented activity:** 2024–2026  
