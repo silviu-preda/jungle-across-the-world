@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-02-au-117-elina-killa-instinct",
+  "revision": "2026-12-03-au-118-hextape-locd-out-rejected",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -825,6 +825,12 @@
       "status": "qualified",
       "detail": "Local Sydney imprint and party network; Rydeen & SOVBLKPSSY DONT TELL ANYONE (SXS001, 2026) independently published through it. Owner 2026-12-02 accepted track LESBIANISM as jungle, qualifying label through local production. Previously linked to local Rydeen and SOVBLKPSSY activity.",
       "url": "https://sovblkpssy.bandcamp.com/album/dont-tell-anyone"
+    },
+    {
+      "name": "Powertrip",
+      "city": "Melbourne, Australia (reported; independent operation verification pending)",
+      "status": "contextual",
+      "detail": "Hextape – Loc'd Out on >:) (2022) owner-auditioned 2026-12-03 and explicitly rejected as jungle despite small Amen insertions. No qualifying label evidence from this track; other catalogue untested."
     }
   ],
   "listening": [
@@ -2609,6 +2615,12 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-02: 'this is v good, and jungle'. Positive quality reaction and explicit jungle qualification. Artist Bandcamp identifies Sydney, Australia.",
       "url": "https://elinaxo.bandcamp.com/track/killa-instinct"
+    },
+    {
+      "label": "Powertrip",
+      "release": "Hextape – Loc'd Out (>:), 2022)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-03: 'this is some weird electro shit; not bad, but not jungle; has small amen insertions but the general vibe is not jungle'. Explicit non-jungle verdict; no repeat listening."
     }
   ],
   "artist_provenance": [
@@ -3321,6 +3333,12 @@
       "location": "Sydney, Australia (artist Bandcamp)",
       "status": "qualified",
       "notes": "Sydney-based independent producer. Killa Instinct (self-released 6 Nov 2026) directly accepted by owner 2026-12-02 as 'v good, and jungle'; one independently located Australian artist and accepted jungle production is sufficient. Do not assign other releases solely to reconfirm artist qualification."
+    },
+    {
+      "name": "Hextape / Bridget Chappell",
+      "location": "Melbourne, Australia (reported)",
+      "status": "contextual",
+      "notes": "Loc'd Out from >:) (2022; Powertrip) judged interesting experimental/electro, with small Amen insertions but overall not jungle by owner on 2026-12-03. No jungle qualification through this test; unrelated catalogue untested."
     }
   ],
   "open_tasks": [
