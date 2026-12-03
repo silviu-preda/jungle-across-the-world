@@ -259,6 +259,14 @@ Club Moss and **Henri O. R. Asar / Harrison Rae** are included through **[Transi
 
 ### Melbourne
 
+#### File Explorer — Melbourne jungle/hip-hop crossover
+
+**Documented qualifying activity:** *Good Life (Jungle Remix)* (date to establish)  
+**Location:** Melbourne / Naarm (artist [Bandcamp](https://fileexplorer.bandcamp.com/))  
+**Role:** Qualifying jungle crossover artist; independent self-release
+
+The owner listened to **Good Life (Jungle Remix)** on 3 December 2026 and accepted it as a "v cool mashup of jungle and hip-hop". This directly establishes jungle crossover material from the Melbourne-based File Explorer project. The artist is linked to other Australian electronic music activity, but the accepted track is treated as self-released rather than assigning its label credit to an unrelated imprint. Other untested releases do not require audition solely to strengthen this artist's qualification.
+
 #### Rising Lantern Records
 
 **Relevant activity:** 2008–present  
