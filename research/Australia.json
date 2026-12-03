@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-03-au-118-hextape-locd-out-rejected",
+  "revision": "2026-12-03-au-119-file-explorer-good-life",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2621,6 +2621,13 @@
       "release": "Hextape – Loc'd Out (>:), 2022)",
       "status": "excluded",
       "verdict": "Owner 2026-12-03: 'this is some weird electro shit; not bad, but not jungle; has small amen insertions but the general vibe is not jungle'. Explicit non-jungle verdict; no repeat listening."
+    },
+    {
+      "label": "File Explorer (self-released; label for this track unverified)",
+      "release": "File Explorer – Good Life (Jungle Remix)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-03: 'this is v cool mashup of jungle and hip-hop'. Owner explicitly identifies jungle/hip-hop fusion and positively accepts track as qualifying jungle crossover. Do not reassign.",
+      "url": "https://fileexplorer.bandcamp.com/"
     }
   ],
   "artist_provenance": [
@@ -3339,6 +3346,13 @@
       "location": "Melbourne, Australia (reported)",
       "status": "contextual",
       "notes": "Loc'd Out from >:) (2022; Powertrip) judged interesting experimental/electro, with small Amen insertions but overall not jungle by owner on 2026-12-03. No jungle qualification through this test; unrelated catalogue untested."
+    },
+    {
+      "name": "File Explorer / Max Kearney",
+      "location": "Melbourne / Naarm, Australia (artist Bandcamp identifies Melbourne; alias attribution requires independent corroboration)",
+      "status": "qualified",
+      "notes": "Owner 2026-12-03: 'this is v cool mashup of jungle and hip-hop' about Good Life (Jungle Remix). Qualifying jungle/hip-hop crossover. Self-released via File Explorer Bandcamp; Delight Records is an associated label from prior research, not automatically credited as this track's label. Do not repeat track to reconfirm.",
+      "url": "https://fileexplorer.bandcamp.com/"
     }
   ],
   "open_tasks": [
@@ -3363,6 +3377,7 @@
     "Post-PR47 uncommitted listening batch: Replicant/Jungle Rumble and SNAX rejected; bluescreen contextual; Synetik/Mode audio inaccessible and deferred; Grumblemorph Jungle Punk's Not Dead rejected. Mongrel Audio's NiN Remix accepted as borderline jungle; verify independently sourced artist provenance and published credits. Avoid repeating completed listening.",
     "2026-12-01: XNA qualifies as Brisbane jungle artist through two owner-auditioned tracks (All They Shared; Afro Blue jungle edit). Self-releases only; no label allocation inferred. Turbo Chook Pinnacle Bitch remix rejected for jungle. No repeat listening needed for either XNA track.",
     "silkXS and both Rydeen/SOVBLKPSSY qualified via LESBIANISM (2026); stop when representative evidence established. No duplicate listening of DONT TELL ANYONE to reconfirm jungle. Local Sydney production and imprint confirmed from release credits.",
-    "ELINA qualifies as Sydney jungle artist via owner-accepted Killa Instinct (6 Nov 2026), location from her artist Bandcamp. Self-released: do not invent a label or reassign catalogue listening to reconfirm qualification."
+    "ELINA qualifies as Sydney jungle artist via owner-accepted Killa Instinct (6 Nov 2026), location from her artist Bandcamp. Self-released: do not invent a label or reassign catalogue listening to reconfirm qualification.",
+    "File Explorer qualified as Melbourne artist on user-accepted Good Life (Jungle Remix), jungle/hip-hop crossover (2026-12-03). Independently establish Max Kearney alias if a sourced identity note is required; do not infer that this self-release qualifies Delight Records anew."
   ]
 }
