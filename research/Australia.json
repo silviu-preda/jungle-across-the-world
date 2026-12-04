@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-04-au-122-jaise-one-little-bit-dnb",
+  "revision": "2026-12-04-au-123-static-structures-dragon-break",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -831,6 +831,13 @@
       "city": "Melbourne, Australia (reported; independent operation verification pending)",
       "status": "contextual",
       "detail": "Hextape – Loc'd Out on >:) (2022) owner-auditioned 2026-12-03 and explicitly rejected as jungle despite small Amen insertions. No qualifying label evidence from this track; other catalogue untested."
+    },
+    {
+      "name": "Nice & Deadly",
+      "city": "Brazil (foreign label; not Australian)",
+      "status": "contextual",
+      "detail": "Brazilian label per Bandcamp. Its ND007 Duck & Cover EP (7 May 2021) contains Brisbane-based Static Structures' owner-accepted qualifying jungle track Dragon Break. Artist qualifies for Australia; the Brazilian label does not become an Australian label.",
+      "url": "https://nicendeadly.bandcamp.com/"
     }
   ],
   "listening": [
@@ -2649,6 +2656,13 @@
       "status": "excluded",
       "verdict": "Owner 2026-12-04: 'it doesn't; DnB is much more accurate' in response to whether this Jaise track qualifies. Explicitly rejected as jungle; it is more accurately DnB. Together with borderline Undiluted Solvent, leave Jaise contextual; do not repeat auditions.",
       "url": "https://straightupbreakbeat.bandcamp.com/album/interception-i"
+    },
+    {
+      "label": "Nice & Deadly (Brazil; foreign label)",
+      "release": "Static Structures – Dragon Break (ND007 Duck & Cover EP, 2021)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-04: 'this qualifies, surprisingly good even'. Explicit positive jungle verdict. Contrasts with separate excluded Rub A Duck (Dub Temple Records, 2018). Independent Brisbane artist provenance and Darren Whyte credit on release; Brazilian foreign label.",
+      "url": "https://staticstructures.bandcamp.com/album/nd007-duck-cover-ep"
     }
   ],
   "artist_provenance": [
@@ -3387,6 +3401,13 @@
       "status": "contextual",
       "notes": "Owner 2026-12-04 listened to Undiluted Solvent from Disciples Of The Unreal II (Ohm Resistance, 2026) and called it borderline jungle, not a clean qualification. Label specifically calls this original jungle, but owner's own verdict takes precedence. Further listening nominated: One Little Bit (Straight Up Breakbeat, 2025), present as track 10 on Interception I (Bandcamp), with atmospheric-jungle category in external database but issuer calls the compilation deep/dark techstep; Owner 2026-12-04 listened and rejected it as jungle: DnB is the more accurate genre. Jaise remains contextual (not an Australian jungle qualification); no more Jaise auditions currently needed. Real name Jason Robb credited on Metalheadz Bandcamp. UK/foreign label releases do not qualify Australian label activity.",
       "url": "https://metalheadz.bandcamp.com/album/the-client-ep"
+    },
+    {
+      "name": "Static Structures / Darren Whyte",
+      "location": "Brisbane, Australia (Glasgow origin)",
+      "status": "qualified",
+      "notes": "Bandcamp credits on ND007 Duck & Cover (Nice & Deadly, Brazil, released 7 May 2021) identify Brisbane-based Static Structures, originally from Glasgow, and producer Darren Whyte. Owner 2026-12-04 explicitly qualified Dragon Break as jungle ('this qualifies, surprisingly good even'). Preserve separate earlier negative verdict: Rub A Duck (Duck Step EP, Dub Temple Records, 2018) was judged not jungle by owner 2026-11-18; one rejected track does not disqualify artist. Brazilian Nice & Deadly does not establish an Australian label.",
+      "url": "https://staticstructures.bandcamp.com/album/nd007-duck-cover-ep"
     }
   ],
   "open_tasks": [
@@ -3415,6 +3436,7 @@
     "File Explorer qualified as Melbourne artist on user-accepted Good Life (Jungle Remix), jungle/hip-hop crossover (2026-12-03). Independently establish Max Kearney alias if a sourced identity note is required; do not infer that this self-release qualifies Delight Records anew.",
     "Remixed by PJ – The Dangerous Three (PJ's Jungle Remix), 2026: owner explicitly rejected as pure hip-hop on 2026-12-04, despite track title. For future listening, verify direct Bandcamp track availability and discoverability; user had difficulty locating the track from search strings. No repeat.",
     "Jaise / Jason Robb (Western Australia): Undiluted Solvent borderline jungle, not qualified (2026-12-04). One Little Bit on Straight Up Breakbeat Interception I track 10 proposed for audition. Check verdict before artist upgrade. Two verified geographical sources: Metalheadz artist note and local Perth scene profile.",
-    "2026-12-04: Jaise follow-up closed for now: One Little Bit judged DnB rather than jungle, Undiluted Solvent borderline. Artist remains contextual, no further immediate auditions."
+    "2026-12-04: Jaise follow-up closed for now: One Little Bit judged DnB rather than jungle, Undiluted Solvent borderline. Artist remains contextual, no further immediate auditions.",
+    "2026-12-04: Static Structures / Darren Whyte (Glasgow origin, Brisbane scene) qualified via owner-accepted Dragon Break (2021, foreign Brazilian label Nice & Deadly); earlier Rub A Duck rejection stands. Artist no longer needs more listening to prove qualification."
   ]
 }
