@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-03-au-119-file-explorer-good-life",
+  "revision": "2026-12-04-au-120-pj-dangerous-three-rejected",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2628,6 +2628,13 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-03: 'this is v cool mashup of jungle and hip-hop'. Owner explicitly identifies jungle/hip-hop fusion and positively accepts track as qualifying jungle crossover. Do not reassign.",
       "url": "https://fileexplorer.bandcamp.com/"
+    },
+    {
+      "label": "Remixed by PJ (self-released)",
+      "release": "Brother Ali – The Dangerous Three (PJ's Jungle Remix) feat. R.A. The Rugged Man & Masta Ace (Brother Ali – The Mixtape, 2026)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-04: 'found it,but it's pure hip-hop'. Explicitly not jungle despite remix title. User also reported that suggested Bandcamp search strings failed to locate it; do not reassign or rely on search strings for obscure items.",
+      "url": "https://remixedbypj.bandcamp.com/track/the-dangerous-three-pjs-jungle-remix-feat-r-a-the-rugged-man-masta-ace"
     }
   ],
   "artist_provenance": [
@@ -3353,6 +3360,12 @@
       "status": "qualified",
       "notes": "Owner 2026-12-03: 'this is v cool mashup of jungle and hip-hop' about Good Life (Jungle Remix). Qualifying jungle/hip-hop crossover. Self-released via File Explorer Bandcamp; Delight Records is an associated label from prior research, not automatically credited as this track's label. Do not repeat track to reconfirm.",
       "url": "https://fileexplorer.bandcamp.com/"
+    },
+    {
+      "name": "Remixed by PJ",
+      "location": "Melbourne, Australia (artist Bandcamp)",
+      "status": "contextual",
+      "notes": "Owner listened on 2026-12-04 to Brother Ali – The Dangerous Three (PJ's Jungle Remix) from Brother Ali – The Mixtape (2026): pure hip-hop, not jungle, notwithstanding the track title. Artist itself describes his project as unofficial hip-hop mashups. No Australian jungle qualification established. Earlier Bandcamp search was unusually difficult; avoid reassigning."
     }
   ],
   "open_tasks": [
@@ -3378,6 +3391,7 @@
     "2026-12-01: XNA qualifies as Brisbane jungle artist through two owner-auditioned tracks (All They Shared; Afro Blue jungle edit). Self-releases only; no label allocation inferred. Turbo Chook Pinnacle Bitch remix rejected for jungle. No repeat listening needed for either XNA track.",
     "silkXS and both Rydeen/SOVBLKPSSY qualified via LESBIANISM (2026); stop when representative evidence established. No duplicate listening of DONT TELL ANYONE to reconfirm jungle. Local Sydney production and imprint confirmed from release credits.",
     "ELINA qualifies as Sydney jungle artist via owner-accepted Killa Instinct (6 Nov 2026), location from her artist Bandcamp. Self-released: do not invent a label or reassign catalogue listening to reconfirm qualification.",
-    "File Explorer qualified as Melbourne artist on user-accepted Good Life (Jungle Remix), jungle/hip-hop crossover (2026-12-03). Independently establish Max Kearney alias if a sourced identity note is required; do not infer that this self-release qualifies Delight Records anew."
+    "File Explorer qualified as Melbourne artist on user-accepted Good Life (Jungle Remix), jungle/hip-hop crossover (2026-12-03). Independently establish Max Kearney alias if a sourced identity note is required; do not infer that this self-release qualifies Delight Records anew.",
+    "Remixed by PJ – The Dangerous Three (PJ's Jungle Remix), 2026: owner explicitly rejected as pure hip-hop on 2026-12-04, despite track title. For future listening, verify direct Bandcamp track availability and discoverability; user had difficulty locating the track from search strings. No repeat."
   ]
 }
