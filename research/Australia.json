@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-04-au-120-pj-dangerous-three-rejected",
+  "revision": "2026-12-04-au-121-jaise-undiluted-borderline",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2635,6 +2635,13 @@
       "status": "excluded",
       "verdict": "Owner 2026-12-04: 'found it,but it's pure hip-hop'. Explicitly not jungle despite remix title. User also reported that suggested Bandcamp search strings failed to locate it; do not reassign or rely on search strings for obscure items.",
       "url": "https://remixedbypj.bandcamp.com/track/the-dangerous-three-pjs-jungle-remix-feat-r-a-the-rugged-man-masta-ace"
+    },
+    {
+      "label": "Ohm Resistance (foreign label; Australian-artist evidence only)",
+      "release": "Jaise – Undiluted Solvent (Disciples of the Unreal II, 2026)",
+      "status": "contextual",
+      "verdict": "Owner 2026-12-04: 'it's borderline; can you find anything else by Jaise i can listen to?' Explicit borderline jungle verdict, not clean accepted jungle qualification; label marketing claims 'original Jungle' cannot override owner's listening. Keep Jaise contextual pending second track.",
+      "url": "https://ohmresistance.bandcamp.com/album/disciples-of-the-unreal-ii"
     }
   ],
   "artist_provenance": [
@@ -3366,6 +3373,13 @@
       "location": "Melbourne, Australia (artist Bandcamp)",
       "status": "contextual",
       "notes": "Owner listened on 2026-12-04 to Brother Ali – The Dangerous Three (PJ's Jungle Remix) from Brother Ali – The Mixtape (2026): pure hip-hop, not jungle, notwithstanding the track title. Artist itself describes his project as unofficial hip-hop mashups. No Australian jungle qualification established. Earlier Bandcamp search was unusually difficult; avoid reassigning."
+    },
+    {
+      "name": "Jaise / Jason Robb",
+      "location": "Western Australia (independently stated by Metalheadz; Perth reported in Australian music sources)",
+      "status": "contextual",
+      "notes": "Owner 2026-12-04 listened to Undiluted Solvent from Disciples Of The Unreal II (Ohm Resistance, 2026) and called it borderline jungle, not a clean qualification. Label specifically calls this original jungle, but owner's own verdict takes precedence. Further listening nominated: One Little Bit (Straight Up Breakbeat, 2025), present as track 10 on Interception I (Bandcamp), with atmospheric-jungle category in external database but issuer calls the compilation deep/dark techstep; classification requires owner ears. Real name Jason Robb credited on Metalheadz Bandcamp. UK/foreign label releases do not qualify Australian label activity.",
+      "url": "https://metalheadz.bandcamp.com/album/the-client-ep"
     }
   ],
   "open_tasks": [
@@ -3392,6 +3406,7 @@
     "silkXS and both Rydeen/SOVBLKPSSY qualified via LESBIANISM (2026); stop when representative evidence established. No duplicate listening of DONT TELL ANYONE to reconfirm jungle. Local Sydney production and imprint confirmed from release credits.",
     "ELINA qualifies as Sydney jungle artist via owner-accepted Killa Instinct (6 Nov 2026), location from her artist Bandcamp. Self-released: do not invent a label or reassign catalogue listening to reconfirm qualification.",
     "File Explorer qualified as Melbourne artist on user-accepted Good Life (Jungle Remix), jungle/hip-hop crossover (2026-12-03). Independently establish Max Kearney alias if a sourced identity note is required; do not infer that this self-release qualifies Delight Records anew.",
-    "Remixed by PJ – The Dangerous Three (PJ's Jungle Remix), 2026: owner explicitly rejected as pure hip-hop on 2026-12-04, despite track title. For future listening, verify direct Bandcamp track availability and discoverability; user had difficulty locating the track from search strings. No repeat."
+    "Remixed by PJ – The Dangerous Three (PJ's Jungle Remix), 2026: owner explicitly rejected as pure hip-hop on 2026-12-04, despite track title. For future listening, verify direct Bandcamp track availability and discoverability; user had difficulty locating the track from search strings. No repeat.",
+    "Jaise / Jason Robb (Western Australia): Undiluted Solvent borderline jungle, not qualified (2026-12-04). One Little Bit on Straight Up Breakbeat Interception I track 10 proposed for audition. Check verdict before artist upgrade. Two verified geographical sources: Metalheadz artist note and local Perth scene profile."
   ]
 }
