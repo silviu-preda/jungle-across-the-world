@@ -825,6 +825,10 @@ Burna is a Perth producer/DJ working across hard drum, grime, techno, jungle and
 
 Dizz1 is independently documented as a Melbourne-based producer. On *In The Zone EP* (2023), the owner accepted **_In The Zone (Midnight Dubs Remix)_** as qualifying jungle. Because the qualifying version is a remix, keep Dizz1 himself contextual until an original Dizz1 production passes the owner's listening test.
 
+### Buddy J Francis — Adelaide
+
+**Buddy J Francis** qualifies as an Australian jungle artist through **Underwater Jungle**, which the owner accepted on 4 December 2026 as “a v funky jungle”. This is an artist-level qualification, not evidence of a separate label. The precise release metadata and independent Adelaide provenance remain to be verified before adding stronger attribution claims.
+
 ### Context and deferred listening
 
 - [JM Records – Jimi E, Universal Love](https://jmrecords.bandcamp.com/album/jmr001)
