@@ -418,6 +418,14 @@ The wider Animalia catalogue was screened without another sufficiently specific 
 
 ### Brisbane
 
+#### Static Structures / Darren Whyte — Brisbane
+
+**Documented jungle activity:** 2021  
+**Location:** Brisbane / Meanjin (Glasgow origin)  
+**Role:** Qualifying Australian-scene jungle producer; cross-border label release
+
+**Static Structures** is the project of Darren Whyte, who was active in Glasgow's 1990s hip-hop, dub, hardcore and jungle scenes and subsequently settled in Brisbane. The owner listened to **[Dragon Break](https://staticstructures.bandcamp.com/album/nd007-duck-cover-ep)** (5:02) from *Duck & Cover EP* (ND007, 7 May 2021) and expressly qualified it as jungle, adding that it was “surprisingly good”. The record's release label, **[Nice & Deadly](https://nicendeadly.bandcamp.com/)**, identifies itself as **Brazilian**, so this qualifies the Brisbane producer, **not** an Australian label. The earlier audition of **Rub A Duck** (*Duck Step*, 2018, Brisbane's Dub Temple Records) remains explicitly **rejected** as jungle; both separate track verdicts are preserved.
+
 #### XNA — self-released jungle edits
 
 **Relevant activity:** 2026 (verified jungle releases)  
