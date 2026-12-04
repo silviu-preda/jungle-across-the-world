@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-04-au-121-jaise-undiluted-borderline",
+  "revision": "2026-12-04-au-122-jaise-one-little-bit-dnb",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2642,6 +2642,13 @@
       "status": "contextual",
       "verdict": "Owner 2026-12-04: 'it's borderline; can you find anything else by Jaise i can listen to?' Explicit borderline jungle verdict, not clean accepted jungle qualification; label marketing claims 'original Jungle' cannot override owner's listening. Keep Jaise contextual pending second track.",
       "url": "https://ohmresistance.bandcamp.com/album/disciples-of-the-unreal-ii"
+    },
+    {
+      "label": "Straight Up Breakbeat (artist release; Australian label status not established)",
+      "release": "Jaise – One Little Bit (Interception I, 2024 compilation; also separate issue 2025)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-04: 'it doesn't; DnB is much more accurate' in response to whether this Jaise track qualifies. Explicitly rejected as jungle; it is more accurately DnB. Together with borderline Undiluted Solvent, leave Jaise contextual; do not repeat auditions.",
+      "url": "https://straightupbreakbeat.bandcamp.com/album/interception-i"
     }
   ],
   "artist_provenance": [
@@ -3378,7 +3385,7 @@
       "name": "Jaise / Jason Robb",
       "location": "Western Australia (independently stated by Metalheadz; Perth reported in Australian music sources)",
       "status": "contextual",
-      "notes": "Owner 2026-12-04 listened to Undiluted Solvent from Disciples Of The Unreal II (Ohm Resistance, 2026) and called it borderline jungle, not a clean qualification. Label specifically calls this original jungle, but owner's own verdict takes precedence. Further listening nominated: One Little Bit (Straight Up Breakbeat, 2025), present as track 10 on Interception I (Bandcamp), with atmospheric-jungle category in external database but issuer calls the compilation deep/dark techstep; classification requires owner ears. Real name Jason Robb credited on Metalheadz Bandcamp. UK/foreign label releases do not qualify Australian label activity.",
+      "notes": "Owner 2026-12-04 listened to Undiluted Solvent from Disciples Of The Unreal II (Ohm Resistance, 2026) and called it borderline jungle, not a clean qualification. Label specifically calls this original jungle, but owner's own verdict takes precedence. Further listening nominated: One Little Bit (Straight Up Breakbeat, 2025), present as track 10 on Interception I (Bandcamp), with atmospheric-jungle category in external database but issuer calls the compilation deep/dark techstep; Owner 2026-12-04 listened and rejected it as jungle: DnB is the more accurate genre. Jaise remains contextual (not an Australian jungle qualification); no more Jaise auditions currently needed. Real name Jason Robb credited on Metalheadz Bandcamp. UK/foreign label releases do not qualify Australian label activity.",
       "url": "https://metalheadz.bandcamp.com/album/the-client-ep"
     }
   ],
@@ -3407,6 +3414,7 @@
     "ELINA qualifies as Sydney jungle artist via owner-accepted Killa Instinct (6 Nov 2026), location from her artist Bandcamp. Self-released: do not invent a label or reassign catalogue listening to reconfirm qualification.",
     "File Explorer qualified as Melbourne artist on user-accepted Good Life (Jungle Remix), jungle/hip-hop crossover (2026-12-03). Independently establish Max Kearney alias if a sourced identity note is required; do not infer that this self-release qualifies Delight Records anew.",
     "Remixed by PJ – The Dangerous Three (PJ's Jungle Remix), 2026: owner explicitly rejected as pure hip-hop on 2026-12-04, despite track title. For future listening, verify direct Bandcamp track availability and discoverability; user had difficulty locating the track from search strings. No repeat.",
-    "Jaise / Jason Robb (Western Australia): Undiluted Solvent borderline jungle, not qualified (2026-12-04). One Little Bit on Straight Up Breakbeat Interception I track 10 proposed for audition. Check verdict before artist upgrade. Two verified geographical sources: Metalheadz artist note and local Perth scene profile."
+    "Jaise / Jason Robb (Western Australia): Undiluted Solvent borderline jungle, not qualified (2026-12-04). One Little Bit on Straight Up Breakbeat Interception I track 10 proposed for audition. Check verdict before artist upgrade. Two verified geographical sources: Metalheadz artist note and local Perth scene profile.",
+    "2026-12-04: Jaise follow-up closed for now: One Little Bit judged DnB rather than jungle, Undiluted Solvent borderline. Artist remains contextual, no further immediate auditions."
   ]
 }
