@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-04-au-124-nutcase-papachubba-flex-verdicts",
+  "revision": "2026-12-04-au-125-listening",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2684,6 +2684,36 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-04: 'track 4, Flex, is the junglest!' Strongest jungle track of the release. Do not reassign.",
       "url": "https://nutcasepapachubba.bandcamp.com/track/flex"
+    },
+    {
+      "label": "Subjoi / Lost Palms",
+      "release": "Subjoi – Count It Off (Steadfast EP, 2021)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-04: 2-step, not jungle."
+    },
+    {
+      "label": "MADARASI (self-released)",
+      "release": "MADARASI – Counting (Madarasi's Jungle Revision)",
+      "status": "contextual",
+      "verdict": "Owner 2026-12-04: some jungle but unconvincing; catalogue follow-up found no compelling qualification."
+    },
+    {
+      "label": "DJ TR!P (self-released)",
+      "release": "DJ TR!P – Pearl Orange Lamborghini Murciélago",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-04: noise rather than jungle; prior Cocaine Kills Cancer rejection stands."
+    },
+    {
+      "label": "Wolf Asylum (self-released)",
+      "release": "Wolf Asylum – Electric Jungle (Psychedelatron)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-04: Crystal Method-style, not jungle."
+    },
+    {
+      "label": "Buddy J Francis (self-released)",
+      "release": "Buddy J Francis – Underwater Jungle",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-04: 'a v funky jungle'. Accepted; precise release metadata requires verification."
     }
   ],
   "artist_provenance": [
@@ -3436,6 +3466,36 @@
       "status": "provenance_required",
       "notes": "Owner accepted Falling Inside and Flex (strongest jungle) on Flex (1997) on 2026-12-04; Floating Inside contextual D&B-leaning jungle flavour. Musical qualification established, but independent Australian activity/location evidence must be verified before country allocation. Do not reassign other Flex tracks merely to exhaust the release.",
       "url": "https://nutcasepapachubba.bandcamp.com/"
+    },
+    {
+      "name": "Subjoi",
+      "location": "Adelaide (reported)",
+      "status": "contextual",
+      "notes": "Count It Off rejected as 2-step."
+    },
+    {
+      "name": "MADARASI",
+      "location": "Melbourne (reported)",
+      "status": "contextual",
+      "notes": "Counting revision contextual; no sufficient jungle evidence."
+    },
+    {
+      "name": "DJ TR!P",
+      "location": "Adelaide (reported)",
+      "status": "excluded",
+      "notes": "Two separate tracks rejected for jungle."
+    },
+    {
+      "name": "Wolf Asylum",
+      "location": "Australia (city unverified)",
+      "status": "excluded",
+      "notes": "Electric Jungle rejected as big beat."
+    },
+    {
+      "name": "Buddy J Francis",
+      "location": "Adelaide (reported; independently verify)",
+      "status": "qualified",
+      "notes": "Underwater Jungle qualified by owner as funky jungle. Self-released; no label inferred."
     }
   ],
   "open_tasks": [
@@ -3466,6 +3526,7 @@
     "Jaise / Jason Robb (Western Australia): Undiluted Solvent borderline jungle, not qualified (2026-12-04). One Little Bit on Straight Up Breakbeat Interception I track 10 proposed for audition. Check verdict before artist upgrade. Two verified geographical sources: Metalheadz artist note and local Perth scene profile.",
     "2026-12-04: Jaise follow-up closed for now: One Little Bit judged DnB rather than jungle, Undiluted Solvent borderline. Artist remains contextual, no further immediate auditions.",
     "2026-12-04: Static Structures / Darren Whyte (Glasgow origin, Brisbane scene) qualified via owner-accepted Dragon Break (2021, foreign Brazilian label Nice & Deadly); earlier Rub A Duck rejection stands. Artist no longer needs more listening to prove qualification.",
-    "2026-12-04: Nutcase & Papachubba Flex (1997) owner accepted Falling Inside and Flex as jungle (Flex strongest); Floating Inside contextual jungle-flavoured D&B. Stop track-by-track exploration; independently establish duo's Australian activity/provenance before Australian artist allocation. Best Effort remains contextual as a label."
+    "2026-12-04: Nutcase & Papachubba Flex (1997) owner accepted Falling Inside and Flex as jungle (Flex strongest); Floating Inside contextual jungle-flavoured D&B. Stop track-by-track exploration; independently establish duo's Australian activity/provenance before Australian artist allocation. Best Effort remains contextual as a label.",
+    "Post-PR49 listening: Subjoi Count It Off excluded; MADARASI Counting revision contextual; DJ TR!P Pearl Orange Lamborghini Murciélago excluded; Wolf Asylum Electric Jungle excluded; Buddy J Francis Underwater Jungle qualified. Verify Buddy release metadata and geographic provenance; no repeat auditions."
   ]
 }
