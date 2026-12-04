@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-04-au-123-static-structures-dragon-break",
+  "revision": "2026-12-04-au-124-nutcase-papachubba-flex-verdicts",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -278,7 +278,7 @@
       "name": "Best Effort",
       "city": "Australia",
       "status": "contextual",
-      "detail": "Nutcase & Papachubba/Hugh B minor follow-up."
+      "detail": "Nutcase & Papachubba Flex (1997): Falling Inside and Flex explicitly qualified by owner 2026-12-04; Floating Inside D&B-leaning with jungle flavour, contextual/worth mentioning. Historical Australian scene/label connection remains contextual, independently assess artist provenance. Hugh B follow-up recorded separately. No more track-by-track listening on this release."
     },
     {
       "name": "ZZAAPP Records",
@@ -2663,6 +2663,27 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-04: 'this qualifies, surprisingly good even'. Explicit positive jungle verdict. Contrasts with separate excluded Rub A Duck (Dub Temple Records, 2018). Independent Brisbane artist provenance and Darren Whyte credit on release; Brazilian foreign label.",
       "url": "https://staticstructures.bandcamp.com/album/nd007-duck-cover-ep"
+    },
+    {
+      "label": "Best Effort / Gulp Communications",
+      "release": "Nutcase & Papachubba – Falling Inside (Flex, 1997)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-04: 'goes in, yes, i like it and it fits'. Accepted as jungle. Do not reassign.",
+      "url": "https://nutcasepapachubba.bandcamp.com/track/falling-inside"
+    },
+    {
+      "label": "Best Effort / Gulp Communications",
+      "release": "Nutcase & Papachubba – Floating Inside (Flex, 1997)",
+      "status": "contextual",
+      "verdict": "Owner 2026-12-04: 'slightly more towards DnB but still some jungle flav there; worth mentioning'. Retain as jungle-flavoured D&B crossover; not independently clean jungle qualification. Do not reassign.",
+      "url": "https://nutcasepapachubba.bandcamp.com/track/floating-inside"
+    },
+    {
+      "label": "Best Effort / Gulp Communications",
+      "release": "Nutcase & Papachubba – Flex (Flex, 1997; track 4)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-04: 'track 4, Flex, is the junglest!' Strongest jungle track of the release. Do not reassign.",
+      "url": "https://nutcasepapachubba.bandcamp.com/track/flex"
     }
   ],
   "artist_provenance": [
@@ -3408,6 +3429,13 @@
       "status": "qualified",
       "notes": "Bandcamp credits on ND007 Duck & Cover (Nice & Deadly, Brazil, released 7 May 2021) identify Brisbane-based Static Structures, originally from Glasgow, and producer Darren Whyte. Owner 2026-12-04 explicitly qualified Dragon Break as jungle ('this qualifies, surprisingly good even'). Preserve separate earlier negative verdict: Rub A Duck (Duck Step EP, Dub Temple Records, 2018) was judged not jungle by owner 2026-11-18; one rejected track does not disqualify artist. Brazilian Nice & Deadly does not establish an Australian label.",
       "url": "https://staticstructures.bandcamp.com/album/nd007-duck-cover-ep"
+    },
+    {
+      "name": "Nutcase & Papachubba",
+      "location": null,
+      "status": "provenance_required",
+      "notes": "Owner accepted Falling Inside and Flex (strongest jungle) on Flex (1997) on 2026-12-04; Floating Inside contextual D&B-leaning jungle flavour. Musical qualification established, but independent Australian activity/location evidence must be verified before country allocation. Do not reassign other Flex tracks merely to exhaust the release.",
+      "url": "https://nutcasepapachubba.bandcamp.com/"
     }
   ],
   "open_tasks": [
@@ -3437,6 +3465,7 @@
     "Remixed by PJ – The Dangerous Three (PJ's Jungle Remix), 2026: owner explicitly rejected as pure hip-hop on 2026-12-04, despite track title. For future listening, verify direct Bandcamp track availability and discoverability; user had difficulty locating the track from search strings. No repeat.",
     "Jaise / Jason Robb (Western Australia): Undiluted Solvent borderline jungle, not qualified (2026-12-04). One Little Bit on Straight Up Breakbeat Interception I track 10 proposed for audition. Check verdict before artist upgrade. Two verified geographical sources: Metalheadz artist note and local Perth scene profile.",
     "2026-12-04: Jaise follow-up closed for now: One Little Bit judged DnB rather than jungle, Undiluted Solvent borderline. Artist remains contextual, no further immediate auditions.",
-    "2026-12-04: Static Structures / Darren Whyte (Glasgow origin, Brisbane scene) qualified via owner-accepted Dragon Break (2021, foreign Brazilian label Nice & Deadly); earlier Rub A Duck rejection stands. Artist no longer needs more listening to prove qualification."
+    "2026-12-04: Static Structures / Darren Whyte (Glasgow origin, Brisbane scene) qualified via owner-accepted Dragon Break (2021, foreign Brazilian label Nice & Deadly); earlier Rub A Duck rejection stands. Artist no longer needs more listening to prove qualification.",
+    "2026-12-04: Nutcase & Papachubba Flex (1997) owner accepted Falling Inside and Flex as jungle (Flex strongest); Floating Inside contextual jungle-flavoured D&B. Stop track-by-track exploration; independently establish duo's Australian activity/provenance before Australian artist allocation. Best Effort remains contextual as a label."
   ]
 }
