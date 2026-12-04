@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-01-au-114-post-pr47-listening-batch",
+  "revision": "2026-12-04-au-124-nutcase-papachubba-flex-verdicts",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -278,7 +278,7 @@
       "name": "Best Effort",
       "city": "Australia",
       "status": "contextual",
-      "detail": "Nutcase & Papachubba/Hugh B minor follow-up."
+      "detail": "Nutcase & Papachubba Flex (1997): Falling Inside and Flex explicitly qualified by owner 2026-12-04; Floating Inside D&B-leaning with jungle flavour, contextual/worth mentioning. Historical Australian scene/label connection remains contextual, independently assess artist provenance. Hugh B follow-up recorded separately. No more track-by-track listening on this release."
     },
     {
       "name": "ZZAAPP Records",
@@ -812,6 +812,32 @@
       "city": "Sydney (reported)",
       "status": "contextual",
       "detail": "Grumblemorph – Jungle Punk's Not Dead rejected by owner; broader label catalogue not thereby excluded."
+    },
+    {
+      "name": "Soul Has No Tempo",
+      "city": "Brisbane (label operation independently reported; recheck as necessary)",
+      "status": "contextual",
+      "detail": "Miss Kaninna – Pinnacle Bitch (Turbo Chook Remix) (KANINNA REMIXES, 2026) was rejected for jungle by owner on 2026-12-01; no jungle qualification established by this track."
+    },
+    {
+      "name": "silkXS",
+      "city": "Sydney / Eora",
+      "status": "qualified",
+      "detail": "Local Sydney imprint and party network; Rydeen & SOVBLKPSSY DONT TELL ANYONE (SXS001, 2026) independently published through it. Owner 2026-12-02 accepted track LESBIANISM as jungle, qualifying label through local production. Previously linked to local Rydeen and SOVBLKPSSY activity.",
+      "url": "https://sovblkpssy.bandcamp.com/album/dont-tell-anyone"
+    },
+    {
+      "name": "Powertrip",
+      "city": "Melbourne, Australia (reported; independent operation verification pending)",
+      "status": "contextual",
+      "detail": "Hextape – Loc'd Out on >:) (2022) owner-auditioned 2026-12-03 and explicitly rejected as jungle despite small Amen insertions. No qualifying label evidence from this track; other catalogue untested."
+    },
+    {
+      "name": "Nice & Deadly",
+      "city": "Brazil (foreign label; not Australian)",
+      "status": "contextual",
+      "detail": "Brazilian label per Bandcamp. Its ND007 Duck & Cover EP (7 May 2021) contains Brisbane-based Static Structures' owner-accepted qualifying jungle track Dragon Break. Artist qualifies for Australia; the Brazilian label does not become an Australian label.",
+      "url": "https://nicendeadly.bandcamp.com/"
     }
   ],
   "listening": [
@@ -2562,6 +2588,102 @@
       "release": "Grumblemorph – Jungle Punk's Not Dead (Punky Jungle Tekno Party, 2024)",
       "status": "excluded",
       "verdict": "Owner 2026-12-01: 'this is not jungle'. No jungle qualification from this track; no repeat listening."
+    },
+    {
+      "label": "Soul Has No Tempo",
+      "release": "Miss Kaninna – Pinnacle Bitch (Turbo Chook Remix) (KANINNA REMIXES, 2026)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-01: 'not jungle, move on; crap tune'. Rejected for jungle; do not reassign."
+    },
+    {
+      "label": "XNA (self-released; no distinct imprint verified)",
+      "release": "XNA – All They Shared (KETTAMA Jungle Flip) (2026)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-01 explicitly affirmed: 'it is jungle; both the Erikah Badu remix and the one you recommended'. This track is jungle. Earlier owner described XNA as 'quite good'.",
+      "url": "https://xnamusic.bandcamp.com/track/xna-all-they-shared-kettama-jungle-flip"
+    },
+    {
+      "label": "XNA (self-released; no distinct imprint verified)",
+      "release": "Erykah Badu – Afro Blue (XNA's Jungle Edit) (2026)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-01 explicitly affirmed that this edit is jungle; broader judgement: 'XNA is very jungle across releases'. This is an owner judgement about catalogue orientation, not a track-by-track certification.",
+      "url": "https://xnamusic.bandcamp.com/"
+    },
+    {
+      "label": "silkXS",
+      "release": "Rydeen & SOVBLKPSSY – LESBIANISM (DONT TELL ANYONE, SXS001, 2026)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-02: 'yes, this goes in'. Explicit acceptance as jungle, following one-track listening recommendation. The duo's Sydney production and silkXS label credits independently documented.",
+      "url": "https://sovblkpssy.bandcamp.com/album/dont-tell-anyone"
+    },
+    {
+      "label": "ELINA (self-released; distinct label unverified)",
+      "release": "ELINA – Killa Instinct (2026)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-02: 'this is v good, and jungle'. Positive quality reaction and explicit jungle qualification. Artist Bandcamp identifies Sydney, Australia.",
+      "url": "https://elinaxo.bandcamp.com/track/killa-instinct"
+    },
+    {
+      "label": "Powertrip",
+      "release": "Hextape – Loc'd Out (>:), 2022)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-03: 'this is some weird electro shit; not bad, but not jungle; has small amen insertions but the general vibe is not jungle'. Explicit non-jungle verdict; no repeat listening."
+    },
+    {
+      "label": "File Explorer (self-released; label for this track unverified)",
+      "release": "File Explorer – Good Life (Jungle Remix)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-03: 'this is v cool mashup of jungle and hip-hop'. Owner explicitly identifies jungle/hip-hop fusion and positively accepts track as qualifying jungle crossover. Do not reassign.",
+      "url": "https://fileexplorer.bandcamp.com/"
+    },
+    {
+      "label": "Remixed by PJ (self-released)",
+      "release": "Brother Ali – The Dangerous Three (PJ's Jungle Remix) feat. R.A. The Rugged Man & Masta Ace (Brother Ali – The Mixtape, 2026)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-04: 'found it,but it's pure hip-hop'. Explicitly not jungle despite remix title. User also reported that suggested Bandcamp search strings failed to locate it; do not reassign or rely on search strings for obscure items.",
+      "url": "https://remixedbypj.bandcamp.com/track/the-dangerous-three-pjs-jungle-remix-feat-r-a-the-rugged-man-masta-ace"
+    },
+    {
+      "label": "Ohm Resistance (foreign label; Australian-artist evidence only)",
+      "release": "Jaise – Undiluted Solvent (Disciples of the Unreal II, 2026)",
+      "status": "contextual",
+      "verdict": "Owner 2026-12-04: 'it's borderline; can you find anything else by Jaise i can listen to?' Explicit borderline jungle verdict, not clean accepted jungle qualification; label marketing claims 'original Jungle' cannot override owner's listening. Keep Jaise contextual pending second track.",
+      "url": "https://ohmresistance.bandcamp.com/album/disciples-of-the-unreal-ii"
+    },
+    {
+      "label": "Straight Up Breakbeat (artist release; Australian label status not established)",
+      "release": "Jaise – One Little Bit (Interception I, 2024 compilation; also separate issue 2025)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-04: 'it doesn't; DnB is much more accurate' in response to whether this Jaise track qualifies. Explicitly rejected as jungle; it is more accurately DnB. Together with borderline Undiluted Solvent, leave Jaise contextual; do not repeat auditions.",
+      "url": "https://straightupbreakbeat.bandcamp.com/album/interception-i"
+    },
+    {
+      "label": "Nice & Deadly (Brazil; foreign label)",
+      "release": "Static Structures – Dragon Break (ND007 Duck & Cover EP, 2021)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-04: 'this qualifies, surprisingly good even'. Explicit positive jungle verdict. Contrasts with separate excluded Rub A Duck (Dub Temple Records, 2018). Independent Brisbane artist provenance and Darren Whyte credit on release; Brazilian foreign label.",
+      "url": "https://staticstructures.bandcamp.com/album/nd007-duck-cover-ep"
+    },
+    {
+      "label": "Best Effort / Gulp Communications",
+      "release": "Nutcase & Papachubba – Falling Inside (Flex, 1997)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-04: 'goes in, yes, i like it and it fits'. Accepted as jungle. Do not reassign.",
+      "url": "https://nutcasepapachubba.bandcamp.com/track/falling-inside"
+    },
+    {
+      "label": "Best Effort / Gulp Communications",
+      "release": "Nutcase & Papachubba – Floating Inside (Flex, 1997)",
+      "status": "contextual",
+      "verdict": "Owner 2026-12-04: 'slightly more towards DnB but still some jungle flav there; worth mentioning'. Retain as jungle-flavoured D&B crossover; not independently clean jungle qualification. Do not reassign.",
+      "url": "https://nutcasepapachubba.bandcamp.com/track/floating-inside"
+    },
+    {
+      "label": "Best Effort / Gulp Communications",
+      "release": "Nutcase & Papachubba – Flex (Flex, 1997; track 4)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-04: 'track 4, Flex, is the junglest!' Strongest jungle track of the release. Do not reassign.",
+      "url": "https://nutcasepapachubba.bandcamp.com/track/flex"
     }
   ],
   "artist_provenance": [
@@ -3242,6 +3364,78 @@
       "location": "Sydney (reported)",
       "status": "contextual",
       "notes": "Jungle Punk's Not Dead (2024) explicitly rejected for jungle; no qualification established through this track."
+    },
+    {
+      "name": "XNA",
+      "location": "Brisbane, Australia",
+      "status": "qualified",
+      "notes": "Brisbane location stated on the artist's Bandcamp. Owner explicitly qualified XNA – All They Shared (KETTAMA Jungle Flip) and Erykah Badu – Afro Blue (XNA's Jungle Edit) as jungle on 2026-12-01, and assessed broader XNA releases as strongly jungle-oriented. Two tested tracks suffice for Australian artist qualification; not every untested release is individually qualified. Own Bandcamp/self-released; no distinct Australian label proven."
+    },
+    {
+      "name": "Turbo Chook / Allan McConnell",
+      "location": "Melbourne (reported; independent verification pending)",
+      "status": "contextual",
+      "notes": "2026 remix of Miss Kaninna – Pinnacle Bitch on Brisbane Soul Has No Tempo judged not jungle by owner. No jungle artist qualification on this evidence alone; no assumption about other tracks."
+    },
+    {
+      "name": "Rydeen",
+      "location": "Sydney / Eora",
+      "status": "qualified",
+      "notes": "Sydney-based producer, DJ and FBi Radio host. Co-wrote/co-produced LESBIANISM with SOVBLKPSSY on DONT TELL ANYONE (SXS001, silkXS, 2026); owner explicitly accepts track as jungle (2026-12-02). Label and production geography independently credited. Earlier releases do not require retesting.",
+      "url": "https://rydeenrydeen.bandcamp.com/album/dont-tell-anyone"
+    },
+    {
+      "name": "SOVBLKPSSY",
+      "location": "Sydney / Eora (recording and scene activity verified)",
+      "status": "qualified",
+      "notes": "Co-wrote/co-produced LESBIANISM with Rydeen in Sydney on DONT TELL ANYONE (SXS001, silkXS, 2026); owner accepted jungle (2026-12-02). Participates in local silkXS nightlife and FBi scene. Do not conflate artist with Rydeen or assume untested solo releases qualify individually.",
+      "url": "https://sovblkpssy.bandcamp.com/album/dont-tell-anyone"
+    },
+    {
+      "name": "ELINA",
+      "location": "Sydney, Australia (artist Bandcamp)",
+      "status": "qualified",
+      "notes": "Sydney-based independent producer. Killa Instinct (self-released 6 Nov 2026) directly accepted by owner 2026-12-02 as 'v good, and jungle'; one independently located Australian artist and accepted jungle production is sufficient. Do not assign other releases solely to reconfirm artist qualification."
+    },
+    {
+      "name": "Hextape / Bridget Chappell",
+      "location": "Melbourne, Australia (reported)",
+      "status": "contextual",
+      "notes": "Loc'd Out from >:) (2022; Powertrip) judged interesting experimental/electro, with small Amen insertions but overall not jungle by owner on 2026-12-03. No jungle qualification through this test; unrelated catalogue untested."
+    },
+    {
+      "name": "File Explorer / Max Kearney",
+      "location": "Melbourne / Naarm, Australia (artist Bandcamp identifies Melbourne; alias attribution requires independent corroboration)",
+      "status": "qualified",
+      "notes": "Owner 2026-12-03: 'this is v cool mashup of jungle and hip-hop' about Good Life (Jungle Remix). Qualifying jungle/hip-hop crossover. Self-released via File Explorer Bandcamp; Delight Records is an associated label from prior research, not automatically credited as this track's label. Do not repeat track to reconfirm.",
+      "url": "https://fileexplorer.bandcamp.com/"
+    },
+    {
+      "name": "Remixed by PJ",
+      "location": "Melbourne, Australia (artist Bandcamp)",
+      "status": "contextual",
+      "notes": "Owner listened on 2026-12-04 to Brother Ali – The Dangerous Three (PJ's Jungle Remix) from Brother Ali – The Mixtape (2026): pure hip-hop, not jungle, notwithstanding the track title. Artist itself describes his project as unofficial hip-hop mashups. No Australian jungle qualification established. Earlier Bandcamp search was unusually difficult; avoid reassigning."
+    },
+    {
+      "name": "Jaise / Jason Robb",
+      "location": "Western Australia (independently stated by Metalheadz; Perth reported in Australian music sources)",
+      "status": "contextual",
+      "notes": "Owner 2026-12-04 listened to Undiluted Solvent from Disciples Of The Unreal II (Ohm Resistance, 2026) and called it borderline jungle, not a clean qualification. Label specifically calls this original jungle, but owner's own verdict takes precedence. Further listening nominated: One Little Bit (Straight Up Breakbeat, 2025), present as track 10 on Interception I (Bandcamp), with atmospheric-jungle category in external database but issuer calls the compilation deep/dark techstep; Owner 2026-12-04 listened and rejected it as jungle: DnB is the more accurate genre. Jaise remains contextual (not an Australian jungle qualification); no more Jaise auditions currently needed. Real name Jason Robb credited on Metalheadz Bandcamp. UK/foreign label releases do not qualify Australian label activity.",
+      "url": "https://metalheadz.bandcamp.com/album/the-client-ep"
+    },
+    {
+      "name": "Static Structures / Darren Whyte",
+      "location": "Brisbane, Australia (Glasgow origin)",
+      "status": "qualified",
+      "notes": "Bandcamp credits on ND007 Duck & Cover (Nice & Deadly, Brazil, released 7 May 2021) identify Brisbane-based Static Structures, originally from Glasgow, and producer Darren Whyte. Owner 2026-12-04 explicitly qualified Dragon Break as jungle ('this qualifies, surprisingly good even'). Preserve separate earlier negative verdict: Rub A Duck (Duck Step EP, Dub Temple Records, 2018) was judged not jungle by owner 2026-11-18; one rejected track does not disqualify artist. Brazilian Nice & Deadly does not establish an Australian label.",
+      "url": "https://staticstructures.bandcamp.com/album/nd007-duck-cover-ep"
+    },
+    {
+      "name": "Nutcase & Papachubba",
+      "location": null,
+      "status": "provenance_required",
+      "notes": "Owner accepted Falling Inside and Flex (strongest jungle) on Flex (1997) on 2026-12-04; Floating Inside contextual D&B-leaning jungle flavour. Musical qualification established, but independent Australian activity/location evidence must be verified before country allocation. Do not reassign other Flex tracks merely to exhaust the release.",
+      "url": "https://nutcasepapachubba.bandcamp.com/"
     }
   ],
   "open_tasks": [
@@ -3263,6 +3457,15 @@
     "2026-11-18 historical listening reconciliation: Unwell – Embers (borderline jungle/DnB, contextual) and Noneohone – Knew It All Along (rejected) recovered from earlier conversation and recorded. Other November 18 verdicts checked against active ledger. This audit covers recovered conversation context, not a guaranteed exhaustive transcript.",
     "Post-PR45 batch: Run Track qualified via Murda (International rejected), Repeat Concrete qualified narrowly via entirety of Hugh B Optiflexing; do not re-audition either release. Verify both Run Track artists' independent geography. Other auditions and deferrals recorded in the listening ledger.",
     "Midnight Spinnaz: find publicly accessible release credits for FLOGA – Distortion and for other tracks on Early Cuts (001). FLOGA attribution was supplied directly by owner on 2026-11-23. Announced imprint launch not yet independently verified. Do not re-audition completed release.",
-    "Post-PR47 uncommitted listening batch: Replicant/Jungle Rumble and SNAX rejected; bluescreen contextual; Synetik/Mode audio inaccessible and deferred; Grumblemorph Jungle Punk's Not Dead rejected. Mongrel Audio's NiN Remix accepted as borderline jungle; verify independently sourced artist provenance and published credits. Avoid repeating completed listening."
+    "Post-PR47 uncommitted listening batch: Replicant/Jungle Rumble and SNAX rejected; bluescreen contextual; Synetik/Mode audio inaccessible and deferred; Grumblemorph Jungle Punk's Not Dead rejected. Mongrel Audio's NiN Remix accepted as borderline jungle; verify independently sourced artist provenance and published credits. Avoid repeating completed listening.",
+    "2026-12-01: XNA qualifies as Brisbane jungle artist through two owner-auditioned tracks (All They Shared; Afro Blue jungle edit). Self-releases only; no label allocation inferred. Turbo Chook Pinnacle Bitch remix rejected for jungle. No repeat listening needed for either XNA track.",
+    "silkXS and both Rydeen/SOVBLKPSSY qualified via LESBIANISM (2026); stop when representative evidence established. No duplicate listening of DONT TELL ANYONE to reconfirm jungle. Local Sydney production and imprint confirmed from release credits.",
+    "ELINA qualifies as Sydney jungle artist via owner-accepted Killa Instinct (6 Nov 2026), location from her artist Bandcamp. Self-released: do not invent a label or reassign catalogue listening to reconfirm qualification.",
+    "File Explorer qualified as Melbourne artist on user-accepted Good Life (Jungle Remix), jungle/hip-hop crossover (2026-12-03). Independently establish Max Kearney alias if a sourced identity note is required; do not infer that this self-release qualifies Delight Records anew.",
+    "Remixed by PJ – The Dangerous Three (PJ's Jungle Remix), 2026: owner explicitly rejected as pure hip-hop on 2026-12-04, despite track title. For future listening, verify direct Bandcamp track availability and discoverability; user had difficulty locating the track from search strings. No repeat.",
+    "Jaise / Jason Robb (Western Australia): Undiluted Solvent borderline jungle, not qualified (2026-12-04). One Little Bit on Straight Up Breakbeat Interception I track 10 proposed for audition. Check verdict before artist upgrade. Two verified geographical sources: Metalheadz artist note and local Perth scene profile.",
+    "2026-12-04: Jaise follow-up closed for now: One Little Bit judged DnB rather than jungle, Undiluted Solvent borderline. Artist remains contextual, no further immediate auditions.",
+    "2026-12-04: Static Structures / Darren Whyte (Glasgow origin, Brisbane scene) qualified via owner-accepted Dragon Break (2021, foreign Brazilian label Nice & Deadly); earlier Rub A Duck rejection stands. Artist no longer needs more listening to prove qualification.",
+    "2026-12-04: Nutcase & Papachubba Flex (1997) owner accepted Falling Inside and Flex as jungle (Flex strongest); Floating Inside contextual jungle-flavoured D&B. Stop track-by-track exploration; independently establish duo's Australian activity/provenance before Australian artist allocation. Best Effort remains contextual as a label."
   ]
 }

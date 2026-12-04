@@ -40,6 +40,24 @@ Iridium 77 qualifies through **Overcast – *Wolfe*** on *IR77-1000* (2025). *Co
 
 ### Sydney
 
+#### ELINA — Sydney jungle producer
+
+**Documented jungle activity:** 2026  
+**Location:** Sydney, Australia (artist Bandcamp)  
+**Role:** Qualifying independent jungle artist; no separate record label established
+
+[ELINA](https://elinaxo.bandcamp.com/track/killa-instinct) released *Killa Instinct* on 6 November 2026. The owner listened on 2 December and explicitly accepted it as jungle, describing it as "v good". The artist's Bandcamp identifies Sydney as the location. This constitutes representative evidence for an Australian jungle artist entry; other ELINA releases are not automatically qualified by this verdict.
+
+#### silkXS — Rydeen & SOVBLKPSSY
+
+**Relevant jungle activity:** 2026  
+**Location:** Sydney / Eora  
+**Role:** Qualifying local label and two jungle-producing artists
+
+**silkXS** is a Sydney imprint and local nightlife project. **Rydeen** and **SOVBLKPSSY** jointly produced *DONT TELL ANYONE* (SXS001, 30 June 2026), with the record explicitly credited as written and produced on Gadigal and Wangal land. The owner listened to **LESBIANISM** and accepted it as jungle on 2 December 2026. This supplies direct, locally produced qualifying evidence for the two artists and their label; the surrounding EP's club, bass and drum-and-bass crossovers do not thereby become automatically classified as jungle. Independent scene corroboration includes Rydeen's Sydney FBi Radio work and local shows involving both artists.
+
+**Sources:** [Release and credits](https://sovblkpssy.bandcamp.com/album/dont-tell-anyone); [Rydeen profile](https://rydeenrydeen.bandcamp.com/album/dont-tell-anyone); [Club 77 interview](https://www.club77.com.au/news/rydeen-in-conversation-with-johnny-lieu); [Mixmag Australia interview](https://mixmag.net.au/index.php/feature/sovblkpssy-rydeens-mutant-manifesto-dont-tell-anyone).
+
 #### Midnight Spinnaz — Sydney / Eora
 
 **Documented activity:** 2024–2026  
@@ -241,6 +259,14 @@ Club Moss and **Henri O. R. Asar / Harrison Rae** are included through **[Transi
 
 ### Melbourne
 
+#### File Explorer — Melbourne jungle/hip-hop crossover
+
+**Documented qualifying activity:** *Good Life (Jungle Remix)* (date to establish)  
+**Location:** Melbourne / Naarm (artist [Bandcamp](https://fileexplorer.bandcamp.com/))  
+**Role:** Qualifying jungle crossover artist; independent self-release
+
+The owner listened to **Good Life (Jungle Remix)** on 3 December 2026 and accepted it as a "v cool mashup of jungle and hip-hop". This directly establishes jungle crossover material from the Melbourne-based File Explorer project. The artist is linked to other Australian electronic music activity, but the accepted track is treated as self-released rather than assigning its label credit to an unrelated imprint. Other untested releases do not require audition solely to strengthen this artist's qualification.
+
 #### Rising Lantern Records
 
 **Relevant activity:** 2008–present  
@@ -391,6 +417,22 @@ The wider Animalia catalogue was screened without another sufficiently specific 
 **kolider** qualifies independently through **[*Inertia Breaks*](https://kolider.bandcamp.com/track/inertia-breaks)** (2025), accepted as jungle. The artist's Melbourne location and Dan Teng identity are documented separately from label geography; the track is self-released.
 
 ### Brisbane
+
+#### Static Structures / Darren Whyte — Brisbane
+
+**Documented jungle activity:** 2021  
+**Location:** Brisbane / Meanjin (Glasgow origin)  
+**Role:** Qualifying Australian-scene jungle producer; cross-border label release
+
+**Static Structures** is the project of Darren Whyte, who was active in Glasgow's 1990s hip-hop, dub, hardcore and jungle scenes and subsequently settled in Brisbane. The owner listened to **[Dragon Break](https://staticstructures.bandcamp.com/album/nd007-duck-cover-ep)** (5:02) from *Duck & Cover EP* (ND007, 7 May 2021) and expressly qualified it as jungle, adding that it was “surprisingly good”. The record's release label, **[Nice & Deadly](https://nicendeadly.bandcamp.com/)**, identifies itself as **Brazilian**, so this qualifies the Brisbane producer, **not** an Australian label. The earlier audition of **Rub A Duck** (*Duck Step*, 2018, Brisbane's Dub Temple Records) remains explicitly **rejected** as jungle; both separate track verdicts are preserved.
+
+#### XNA — self-released jungle edits
+
+**Relevant activity:** 2026 (verified jungle releases)  
+**Location:** Brisbane, Australia  
+**Role:** Qualifying jungle artist (self-released; no distinct label verified)
+
+XNA's own [Bandcamp profile](https://xnamusic.bandcamp.com/) identifies Brisbane as the production base. The owner independently accepted **[All They Shared (KETTAMA Jungle Flip)](https://xnamusic.bandcamp.com/track/xna-all-they-shared-kettama-jungle-flip)** (January 2026) and **Erykah Badu – Afro Blue (XNA's Jungle Edit)** (September 2026) as jungle. The owner also considers XNA's wider output strongly jungle-oriented; this does not establish a verdict for every untested edit. These two pieces of representative listening qualify XNA as an Australian artist without inventing a separate label operation.
 
 #### Mutant Joe — cross-label activity
 
@@ -566,7 +608,7 @@ These entries matter to the surrounding ecosystem, but they are intentionally no
 - **SubSine Records — Melbourne:** a DnB label retained as contextual after the owner judged *Narks – Acidic (Jinx Remix)* worth mentioning but not jungle per se, and *Esym – Lost Within (Future Engineers Remix)* generic repetitive DnB. No qualifying jungle evidence is established by these listens.
 - **Inna Riddim — Sydney:** a broad bass/D&B label rather than a jungle imprint. Aural Blueprint's *Reminisce* passed as a jungle/D&B crossover and supports a narrow contextual label mention. Anomie's *What You Gonna Do About It* remains borderline; Tokyo Noir's *The Feelin' / Keep the Vibes Alive* and *Hijack* featuring Slice MC were rejected.
 - **Golden Orb Records — Brisbane:** an atmospheric/liquid D&B label, not a jungle label. The only qualifying evidence found is Shebuzzz's *In Infinity*, whose aggressive Amen drop passed the listening test. Shebuzzz (Jurij Sophijsky) was based in Bender, Transnistria/Moldova; this is cross-border catalogue evidence, not Australian artist allocation. Golden Orb is therefore a narrow footnote, not a core ecosystem entry.
-- **Best Effort:** not a jungle label. Nutcase & Papachubba and a Hugh B release justify only light artist-level follow-up.
+- **Best Effort:** remains contextual as an Australian label. Owner listening (4 December 2026) accepted Nutcase & Papachubba's *Falling Inside* and *Flex* (the strongest jungle cut) from *Flex* (1997); *Floating Inside* leans toward D&B but retains jungle flavour and is worth mentioning. This establishes representative jungle evidence for the duo without independently proving its Australian scene allocation or upgrading Best Effort. Do not continue track-by-track through the release. Hugh B was investigated separately.
 - **ILIO Records — Melbourne/Naarm:** Marli's *Jungle Tool* was explicitly rejected by the owner as jungle; no stronger qualifying catalogue evidence established in this pass.
 - **New Forms — Perth/Boorloo:** Dr. Telefunken's *Jungle These Days* was judged “sorta but not quite” — borderline jungle vocabulary inside a halftime context, insufficient to qualify the label.
 - **LUNCH Records — Perth/Boorloo:** DEHNOE's *CLOWNING AROUND* was heard beyond the title-track lead and rejected as jungle overall; do not qualify the label or artist from tags alone.
