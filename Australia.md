@@ -22,6 +22,9 @@ Bloody Fist qualifies outright. Its abrasive catalogue spans hardcore, speedcore
 
 Bloody Fist is one of the clearest Australian discoveries in this project, not a contextual footnote.
 
+**Further qualifying artist — Guyver / Fritz Cardozo.** *Race Through Hell* on *FIST14 – Death 2 Darkness EP* (1998) was explicitly accepted by the owner on 10 December 2026 as “a proper jungle tune”. This establishes Guyver's jungle qualification within the historic Newcastle/Bloody Fist network; independent biographical provenance can be refined separately.
+
+
 #### Hardline Rekordingz / Hardline Rekz Digital
 
 **Relevant activity:** 2000s–present  
@@ -824,6 +827,22 @@ Burna is a Perth producer/DJ working across hard drum, grime, techno, jungle and
 ### Dizz1 — Melbourne
 
 Dizz1 is independently documented as a Melbourne-based producer. On *In The Zone EP* (2023), the owner accepted **_In The Zone (Midnight Dubs Remix)_** as qualifying jungle. Because the qualifying version is a remix, keep Dizz1 himself contextual until an original Dizz1 production passes the owner's listening test.
+
+### Buddy J Francis — Adelaide
+
+**Buddy J Francis** qualifies as an Australian jungle artist through **Underwater Jungle**, which the owner accepted on 4 December 2026 as “a v funky jungle”. This is an artist-level qualification, not evidence of a separate label. The precise release metadata and independent Adelaide provenance remain to be verified before adding stronger attribution claims.
+
+#### firebrandboy — artist provenance pending
+
+**firebrandboy – *jungle 3000*** (2024) was explicitly accepted as jungle by the owner on 7 December 2026. This is further qualifying music on established Sydney label **Sydney City Chiptune Ministries**. The artist's own Australian-scene provenance is **not yet independently verified**, so this is label evidence, not an automatic country allocation.
+
+#### Anterograde — Melbourne
+
+**Ahm / Andrew Huhtanen McEwan – *Call*** from *Ansible* (2022) was accepted on 8 December 2026 as a strong jungle track with excellent break chopping. Ahm has a Melbourne research association, and the Melbourne label **Anterograde** gains qualifying jungle evidence. [Release](https://ahmsound.bandcamp.com/album/ansible).
+
+#### Weird Dance Music — Brisbane
+
+The owner's 10 December 2026 listening of **Rule Perty – *Rave 9 (Static Structures Remix)*** found recognizable breaks but the tempo too slow for convincing jungle, so this stays contextual. **Static Structures – *Strange Tales*** from *Weird Dance Music Vol 2* (2015) was substantially better received, but the response was comparative praise rather than an explicit jungle qualification. Leave the label contextual until the genre decision is firmly established. [Catalogue evidence](https://weirddancemusic.bandcamp.com/album/weird-dance-music-vol-2).
 
 ### Context and deferred listening
 
