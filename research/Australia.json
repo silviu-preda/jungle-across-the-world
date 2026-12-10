@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-04-au-125-listening",
+  "revision": "2026-12-10-au-126-session-wrap",
   "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -838,6 +838,20 @@
       "status": "contextual",
       "detail": "Brazilian label per Bandcamp. Its ND007 Duck & Cover EP (7 May 2021) contains Brisbane-based Static Structures' owner-accepted qualifying jungle track Dragon Break. Artist qualifies for Australia; the Brazilian label does not become an Australian label.",
       "url": "https://nicendeadly.bandcamp.com/"
+    },
+    {
+      "name": "Anterograde",
+      "city": "Melbourne",
+      "status": "qualified",
+      "detail": "Ahm Call on Ansible (2022) accepted by owner; locally operated imprint per previous research.",
+      "url": "https://ahmsound.bandcamp.com/album/ansible"
+    },
+    {
+      "name": "Weird Dance Music",
+      "city": "Brisbane",
+      "status": "contextual",
+      "detail": "Rule Perty Rave 9 (Static Structures Remix) contextual (slow); Static Structures Strange Tales favourably received but no explicit jungle verdict, pending firm genre qualification.",
+      "url": "https://weirddancemusic.bandcamp.com/album/weird-dance-music-vol-2"
     }
   ],
   "listening": [
@@ -2714,6 +2728,48 @@
       "release": "Buddy J Francis – Underwater Jungle",
       "status": "qualified",
       "verdict": "Owner 2026-12-04: 'a v funky jungle'. Accepted; precise release metadata requires verification."
+    },
+    {
+      "label": "SLACK 1NE (self-released)",
+      "release": "SLACK 1NE – HARD (2024)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-07: 'nope; next'. Rejected as jungle; Control was previously rejected. Stop reassigning this artist absent materially new evidence."
+    },
+    {
+      "label": "Sydney City Chiptune Ministries",
+      "release": "firebrandboy – jungle 3000 (2024)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-07: 'yep, goes straight in'. Clear jungle acceptance. Artist country provenance must be established independently of the Sydney label."
+    },
+    {
+      "label": "Anterograde (Melbourne)",
+      "release": "Ahm – Call (Ansible, 2022)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-08: 'yup; great track+some cool chops'. Positive acceptance in response to jungle qualification test; good break chopping. Melbourne artist/label provenance from previous research; no further Ansible audition needed."
+    },
+    {
+      "label": "LYCANDOPE (self-released)",
+      "release": "LYCANDOPE – ACID EDGE (ONE FOR THE WOLVES, 2024)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-08: 'nope; next'. Rejected as jungle."
+    },
+    {
+      "label": "Weird Dance Music (Brisbane)",
+      "release": "Rule Perty – Rave 9 (Static Structures Remix) (2019)",
+      "status": "contextual",
+      "verdict": "Owner 2026-12-10: 'v torn ... while the breaks are there, it's just a tad slow'. Slow jungle-adjacent breaks, insufficient to qualify the label alone."
+    },
+    {
+      "label": "Weird Dance Music (Brisbane)",
+      "release": "Static Structures – Strange Tales (Weird Dance Music Vol 2, 2015)",
+      "status": "contextual",
+      "verdict": "Owner 2026-12-10: 'yeah, this is a lot better' compared with Rave 9. Positive reaction but not an explicit jungle genre verdict; prior assistant provisionally marked qualified. Keep as promising label evidence pending explicit qualification, avoiding conversion of praise alone into genre certainty."
+    },
+    {
+      "label": "Bloody Fist Records (Newcastle)",
+      "release": "Guyver – Race Through Hell (FIST14 Death 2 Darkness EP, 1998)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-10: 'yes, this is a proper jungle tune'. Direct qualification for Guyver as Australian-scene artist on Bloody Fist."
     }
   ],
   "artist_provenance": [
@@ -3496,6 +3552,42 @@
       "location": "Adelaide (reported; independently verify)",
       "status": "qualified",
       "notes": "Underwater Jungle qualified by owner as funky jungle. Self-released; no label inferred."
+    },
+    {
+      "name": "SLACK 1NE",
+      "location": "Melbourne/Naarm (previous research lead)",
+      "status": "excluded",
+      "notes": "Owner rejected Control earlier and HARD on 2026-12-07. No qualifying jungle established; stop further artist listening."
+    },
+    {
+      "name": "firebrandboy",
+      "location": null,
+      "status": "provenance_required",
+      "notes": "Owner explicitly accepted jungle 3000 (2024) as jungle on 2026-12-07, via Sydney City Chiptune Ministries. Label is Australian; artist's own Australia-scene activity/location must be corroborated independently before country allocation."
+    },
+    {
+      "name": "Ahm / Andrew Huhtanen McEwan",
+      "location": "Melbourne/Naarm (previous independent radio coverage)",
+      "status": "qualified",
+      "notes": "Owner accepted Call on Ansible (2022) with praise for break chopping. Melbourne-linked Anterograde label; verify precise standalone artist provenance as needed."
+    },
+    {
+      "name": "LYCANDOPE",
+      "location": "Canberra, Australia (previous research lead)",
+      "status": "excluded",
+      "notes": "Owner rejected ACID EDGE from ONE FOR THE WOLVES as jungle 2026-12-08; no qualification."
+    },
+    {
+      "name": "Rule Perty",
+      "location": null,
+      "status": "contextual",
+      "notes": "Rave 9 (Static Structures Remix) owner borderline, breaks but too slow; Australia location unverified; remix alone does not qualify Rule Perty as jungle artist."
+    },
+    {
+      "name": "Guyver / Fritz Cardozo",
+      "location": "Newcastle Australian scene (Bloody Fist historical association)",
+      "status": "qualified",
+      "notes": "Owner explicitly qualified Race Through Hell from FIST14 Death 2 Darkness EP (1998) as 'a proper jungle tune' on 2026-12-10. Historical Newcastle scene connection to be corroborated independently of label when possible."
     }
   ],
   "open_tasks": [
@@ -3527,6 +3619,7 @@
     "2026-12-04: Jaise follow-up closed for now: One Little Bit judged DnB rather than jungle, Undiluted Solvent borderline. Artist remains contextual, no further immediate auditions.",
     "2026-12-04: Static Structures / Darren Whyte (Glasgow origin, Brisbane scene) qualified via owner-accepted Dragon Break (2021, foreign Brazilian label Nice & Deadly); earlier Rub A Duck rejection stands. Artist no longer needs more listening to prove qualification.",
     "2026-12-04: Nutcase & Papachubba Flex (1997) owner accepted Falling Inside and Flex as jungle (Flex strongest); Floating Inside contextual jungle-flavoured D&B. Stop track-by-track exploration; independently establish duo's Australian activity/provenance before Australian artist allocation. Best Effort remains contextual as a label.",
-    "Post-PR49 listening: Subjoi Count It Off excluded; MADARASI Counting revision contextual; DJ TR!P Pearl Orange Lamborghini Murciélago excluded; Wolf Asylum Electric Jungle excluded; Buddy J Francis Underwater Jungle qualified. Verify Buddy release metadata and geographic provenance; no repeat auditions."
+    "Post-PR49 listening: Subjoi Count It Off excluded; MADARASI Counting revision contextual; DJ TR!P Pearl Orange Lamborghini Murciélago excluded; Wolf Asylum Electric Jungle excluded; Buddy J Francis Underwater Jungle qualified. Verify Buddy release metadata and geographic provenance; no repeat auditions.",
+    "2026-12-10 session close: SLACK 1NE HARD rejected; firebrandboy jungle 3000 qualified (artist provenance open); Ahm Call qualified (Anterograde); LYCANDOPE ACID EDGE rejected; Rave 9 Static Structures remix contextual; Static Structures Strange Tales received positive comparison, explicit jungle verdict still unresolved; Guyver Race Through Hell qualified. No repeat auditions. Hedonist Under Control historically contextual, do not present Hedonist as a fresh artist without prior-history check."
   ]
 }
