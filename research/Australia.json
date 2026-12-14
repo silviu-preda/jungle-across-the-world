@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-10-au-126-session-wrap",
-  "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
+  "revision": "2026-12-14-au-127-session-wrap",
+  "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
   "rules": "Owner listening prevails over tags. Keep artist and label geography separate. Never reassign already completed listening on the basis of an unrecovered track verdict.",
@@ -852,6 +852,13 @@
       "status": "contextual",
       "detail": "Rule Perty Rave 9 (Static Structures Remix) contextual (slow); Static Structures Strange Tales favourably received but no explicit jungle verdict, pending firm genre qualification.",
       "url": "https://weirddancemusic.bandcamp.com/album/weird-dance-music-vol-2"
+    },
+    {
+      "name": "Keep Close",
+      "city": "Melbourne",
+      "status": "qualified",
+      "detail": "Azifm lost (2024) explicitly accepted. Local scene operation supported by Melbourne event listing and RA artist profile; associated roster review remains open.",
+      "url": "https://keepcloserecs.bandcamp.com/track/lost"
     }
   ],
   "listening": [
@@ -2770,6 +2777,69 @@
       "release": "Guyver – Race Through Hell (FIST14 Death 2 Darkness EP, 1998)",
       "status": "qualified",
       "verdict": "Owner 2026-12-10: 'yes, this is a proper jungle tune'. Direct qualification for Guyver as Australian-scene artist on Bloody Fist."
+    },
+    {
+      "label": "Zorrovian (self-released)",
+      "release": "Zorrovian – Pictobreaks (Lost and Found, 2025)",
+      "status": "excluded",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'this is at the speed of FSOL, not exactly jungle'. Track rejected; subsequent Whiplash acceptance supersedes artist-level exclusion only.",
+      "url": "https://zorrovian.bandcamp.com/album/lost-and-found"
+    },
+    {
+      "label": "Zorrovian (self-released)",
+      "release": "Zorrovian – Whiplash (Lost and Found, 2025)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'whiplash is actually qualifying!' No repeat audition.",
+      "url": "https://zorrovian.bandcamp.com/album/lost-and-found"
+    },
+    {
+      "label": "Ouput (self-released; distinct imprint unverified)",
+      "release": "Ouput – Nuff Ruff (OUP001, 2025)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'yup, goes straight in'.",
+      "url": "https://ouput-music.bandcamp.com/track/nuff-ruff"
+    },
+    {
+      "label": "Keep Close (Melbourne)",
+      "release": "Azifm – lost (Keep Close 001, 2024)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'oh, what a fab find!!!!! yes yes!' Qualifies artist and label; artist location assessed separately.",
+      "url": "https://keepcloserecs.bandcamp.com/track/lost"
+    },
+    {
+      "label": "IsGwan (self-released)",
+      "release": "IsGwan – On a Ragga Tip Dub (2023)",
+      "status": "excluded",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'ukg'. Not jungle.",
+      "url": "https://isgwan.bandcamp.com/track/on-a-ragga-tip-dub"
+    },
+    {
+      "label": "heartholder (self-released)",
+      "release": "heartholder – Skim (Jazzclub, 2025 EP; track already circulating in 2024)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'yup, let's put it in'. Jazz/jungle fusion.",
+      "url": "https://heartholder.bandcamp.com/album/jazzclub"
+    },
+    {
+      "label": "Twilight (UK)",
+      "release": "Haste & Tursio – Wanna Be (TWILIGHT004 Collabs Vol. 1, 2025)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'oh yes, anthem flav! this is straight in'. Tursio Australian origin reported but based in Manchester; local production activity unresolved.",
+      "url": "https://mrhaste.bandcamp.com/album/twilight-004-collabs-vol-1"
+    },
+    {
+      "label": "Xenura (self-released)",
+      "release": "Xenura – NEED U NOW (feat. Blueski, 2023)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'yep, totally qualifying, let's put it in and continue'. Track accepted; featured artist's production role not established.",
+      "url": "https://xenura.bandcamp.com/track/need-u-now"
+    },
+    {
+      "label": "Andi (self-released; distinct imprint unverified)",
+      "release": "Andi – Fell In Luv (Jungle Edit) (EDITS FROM 2022)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner 2026-12-14: 'yup, goes in'.",
+      "url": "https://heyandi.bandcamp.com/album/edits-from-2022"
     }
   ],
   "artist_provenance": [
@@ -3549,9 +3619,9 @@
     },
     {
       "name": "Buddy J Francis",
-      "location": "Adelaide (reported; independently verify)",
+      "location": "Adelaide (artist Bandcamp)",
       "status": "qualified",
-      "notes": "Underwater Jungle qualified by owner as funky jungle. Self-released; no label inferred."
+      "notes": "Underwater Jungle accepted; Adelaide self-reported https://buddyjfrancis.bandcamp.com/ ; precise release metadata still pending."
     },
     {
       "name": "SLACK 1NE",
@@ -3561,9 +3631,9 @@
     },
     {
       "name": "firebrandboy",
-      "location": null,
-      "status": "provenance_required",
-      "notes": "Owner explicitly accepted jungle 3000 (2024) as jungle on 2026-12-07, via Sydney City Chiptune Ministries. Label is Australian; artist's own Australia-scene activity/location must be corroborated independently before country allocation."
+      "location": "UK (artist Bandcamp)",
+      "status": "qualified",
+      "notes": "jungle 3000 accepted on Sydney City Chiptune Ministries; UK self-reported location https://firebrandboy.bandcamp.com/ ; no Australian artist allocation established."
     },
     {
       "name": "Ahm / Andrew Huhtanen McEwan",
@@ -3588,6 +3658,60 @@
       "location": "Newcastle Australian scene (Bloody Fist historical association)",
       "status": "qualified",
       "notes": "Owner explicitly qualified Race Through Hell from FIST14 Death 2 Darkness EP (1998) as 'a proper jungle tune' on 2026-12-10. Historical Newcastle scene connection to be corroborated independently of label when possible."
+    },
+    {
+      "name": "Zorrovian",
+      "location": "Sunshine Coast, Queensland",
+      "status": "qualified",
+      "notes": "Whiplash accepted; Pictobreaks rejected (too slow). ABC profile: https://www.abc.net.au/triplejunearthed/artist/zorroviann"
+    },
+    {
+      "name": "Ouput",
+      "location": "Melbourne (self-reported in earlier research; independent corroboration pending)",
+      "status": "provenance_required",
+      "notes": "Nuff Ruff accepted. https://ouput-music.bandcamp.com/track/nuff-ruff"
+    },
+    {
+      "name": "Azifm / Aidan Morris",
+      "location": "Christchurch origin; Melbourne scene affiliation documented; UK base also reported",
+      "status": "qualified",
+      "notes": "lost accepted. RA lists NZ-born, Australia-based https://ra.co/dj/azifm ; Melbourne Keep Close event documented at https://www.linesapp.co/artist/azifm ; chronology and canonical multi-country placement remain open."
+    },
+    {
+      "name": "IsGwan / Isaac Walker",
+      "location": "Melbourne (earlier research)",
+      "status": "excluded",
+      "notes": "On a Ragga Tip Dub rejected as UK garage."
+    },
+    {
+      "name": "heartholder / John Troughton",
+      "location": "Sydney/Eora",
+      "status": "qualified",
+      "notes": "Skim accepted; local radio confirms Sydney production base: https://www.fbi.radio/programs/up-for-it/episodes/up-for-it-25th-april-2025"
+    },
+    {
+      "name": "Tursio / Tabby",
+      "location": "Manchester, UK; Australian origin reported",
+      "status": "provenance_required",
+      "notes": "Wanna Be accepted; Haste release notes Australia via Manchester, own profile Manchester. Australian qualifying activity not established. https://tursio.bandcamp.com/ ; https://mrhaste.bandcamp.com/album/twilight-004-collabs-vol-1"
+    },
+    {
+      "name": "Xenura",
+      "location": "Adelaide (ABC Unearthed profile)",
+      "status": "qualified",
+      "notes": "NEED U NOW accepted. https://www.abc.net.au/triplejunearthed/artist/xenura"
+    },
+    {
+      "name": "Blueski",
+      "location": "Perth scene appearance reported; identity and production role pending",
+      "status": "provenance_required",
+      "notes": "Featured on accepted Xenura track; do not infer independent jungle production qualification from feature credit. https://www.perthedm.com.au/perth-djs/"
+    },
+    {
+      "name": "Andi",
+      "location": "Perth (self-declared on Bandcamp; independent corroboration pending)",
+      "status": "provenance_required",
+      "notes": "Fell In Luv (Jungle Edit) accepted. https://heyandi.bandcamp.com/album/edits-from-2022"
     }
   ],
   "open_tasks": [
@@ -3620,6 +3744,7 @@
     "2026-12-04: Static Structures / Darren Whyte (Glasgow origin, Brisbane scene) qualified via owner-accepted Dragon Break (2021, foreign Brazilian label Nice & Deadly); earlier Rub A Duck rejection stands. Artist no longer needs more listening to prove qualification.",
     "2026-12-04: Nutcase & Papachubba Flex (1997) owner accepted Falling Inside and Flex as jungle (Flex strongest); Floating Inside contextual jungle-flavoured D&B. Stop track-by-track exploration; independently establish duo's Australian activity/provenance before Australian artist allocation. Best Effort remains contextual as a label.",
     "Post-PR49 listening: Subjoi Count It Off excluded; MADARASI Counting revision contextual; DJ TR!P Pearl Orange Lamborghini Murciélago excluded; Wolf Asylum Electric Jungle excluded; Buddy J Francis Underwater Jungle qualified. Verify Buddy release metadata and geographic provenance; no repeat auditions.",
-    "2026-12-10 session close: SLACK 1NE HARD rejected; firebrandboy jungle 3000 qualified (artist provenance open); Ahm Call qualified (Anterograde); LYCANDOPE ACID EDGE rejected; Rave 9 Static Structures remix contextual; Static Structures Strange Tales received positive comparison, explicit jungle verdict still unresolved; Guyver Race Through Hell qualified. No repeat auditions. Hedonist Under Control historically contextual, do not present Hedonist as a fresh artist without prior-history check."
+    "2026-12-10 session close: SLACK 1NE HARD rejected; firebrandboy jungle 3000 qualified (artist provenance open); Ahm Call qualified (Anterograde); LYCANDOPE ACID EDGE rejected; Rave 9 Static Structures remix contextual; Static Structures Strange Tales received positive comparison, explicit jungle verdict still unresolved; Guyver Race Through Hell qualified. No repeat auditions. Hedonist Under Control historically contextual, do not present Hedonist as a fresh artist without prior-history check.",
+    "2026-12-14 batch: nine owner verdicts (seven accepted, two rejected), no repeat auditions. Resolve Ouput and Andi independent geography; Tursio Australian qualifying activity; Blueski identity and production role; Azifm chronology/canonical country; Keep Close associated roster. firebrandboy UK and Buddy J Francis Adelaide self-reported profiles recovered. History reconciliation limited to current conversation and existing ledger; exact earlier dates not invented."
   ]
 }
