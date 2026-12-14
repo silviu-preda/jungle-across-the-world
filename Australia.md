@@ -599,6 +599,14 @@ Ross Fader has established Sydney rave/breakbeat-scene activity. *Watashi No Mam
 
 12bit Jungle Out There is a direct jungle entry. The Amiga/12-bit production identity is part of the project's character rather than a reason to file the work only as breakcore. A more precise local and label connection remains to be documented.
 
+### Additional qualifying artists and label — December 2026
+
+- **Keep Close — Melbourne:** Azifm's *lost* (2024) was enthusiastically accepted by the owner. [Release](https://keepcloserecs.bandcamp.com/track/lost). Associated roster review remains open.
+- **Azifm / Aidan Morris — Melbourne scene, Christchurch origin:** The accepted *lost* establishes jungle qualification. [Resident Advisor](https://ra.co/dj/azifm) identifies an Australian base; [Melbourne event evidence](https://www.linesapp.co/artist/azifm) supports local activity. UK base also reported; chronology and canonical multi-country placement remain open.
+- **Zorrovian — Sunshine Coast:** *Whiplash* (2025) accepted; *Pictobreaks* rejected as too slow. [Release](https://zorrovian.bandcamp.com/album/lost-and-found) · [ABC profile](https://www.abc.net.au/triplejunearthed/artist/zorroviann).
+- **heartholder — Sydney/Eora:** Jazz-infused jungle through accepted *Skim* (Jazzclub EP, 2025). [Release](https://heartholder.bandcamp.com/album/jazzclub) · [Sydney radio interview](https://www.fbi.radio/programs/up-for-it/episodes/up-for-it-25th-april-2025).
+- **Xenura — Adelaide:** Accepted *NEED U NOW* (2023), featuring Blueski. [Release](https://xenura.bandcamp.com/track/need-u-now) · [ABC profile](https://www.abc.net.au/triplejunearthed/artist/xenura). Blueski's production role and precise provenance remain open; a feature credit alone does not establish independent production qualification.
+
 ## Context and footnotes
 
 These entries matter to the surrounding ecosystem, but they are intentionally not presented as peers of the core labels above.
@@ -625,6 +633,9 @@ These entries matter to the surrounding ecosystem, but they are intentionally no
 - **Secret World:** DVNS' *Secret Garden* and AD ZEE's *New Aquatic* were both judged D&B; not a qualifying jungle-label entry.
 
 ## Open research ledger
+
+December 2026 owner-qualified music awaiting geographic clarification: **Ouput** (*Nuff Ruff*, Melbourne self-report), **Andi** (*Fell In Luv (Jungle Edit)*, Perth [Bandcamp](https://heyandi.bandcamp.com/album/edits-from-2022)), and **Tursio / Tabby** (*Wanna Be* with Haste, 2025, UK Twilight label; [release](https://mrhaste.bandcamp.com/album/twilight-004-collabs-vol-1) identifies Australia via Manchester, [artist profile](https://tursio.bandcamp.com/) identifies Manchester). No repeat auditions needed; Australian allocation pending stronger evidence. **IsGwan** (*On a Ragga Tip Dub*) was rejected as UK garage; no jungle qualification.
+
 
 The following listening and provenance work is preserved without promoting unresolved material into the ecosystem map:
 
@@ -830,11 +841,11 @@ Dizz1 is independently documented as a Melbourne-based producer. On *In The Zone
 
 ### Buddy J Francis — Adelaide
 
-**Buddy J Francis** qualifies as an Australian jungle artist through **Underwater Jungle**, which the owner accepted on 4 December 2026 as “a v funky jungle”. This is an artist-level qualification, not evidence of a separate label. The precise release metadata and independent Adelaide provenance remain to be verified before adding stronger attribution claims.
+**Buddy J Francis** qualifies as an Australian jungle artist through **Underwater Jungle**, which the owner accepted on 4 December 2026 as “a v funky jungle”. This is an artist-level qualification, not evidence of a separate label. The [artist's Bandcamp profile](https://buddyjfrancis.bandcamp.com/) identifies Adelaide; independent corroboration and precise release metadata remain open.
 
-#### firebrandboy — artist provenance pending
+#### firebrandboy — UK (cross-border contributor)
 
-**firebrandboy – *jungle 3000*** (2024) was explicitly accepted as jungle by the owner on 7 December 2026. This is further qualifying music on established Sydney label **Sydney City Chiptune Ministries**. The artist's own Australian-scene provenance is **not yet independently verified**, so this is label evidence, not an automatic country allocation.
+**firebrandboy – *jungle 3000*** (2024) was explicitly accepted as jungle by the owner on 7 December 2026. This is further qualifying music on established Sydney label **Sydney City Chiptune Ministries**. The artist's [Bandcamp profile](https://firebrandboy.bandcamp.com/) identifies the UK; no qualifying Australian artist activity has been established, so retain this as label evidence only.
 
 #### Anterograde — Melbourne
 
