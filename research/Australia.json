@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-14-au-127-session-wrap",
+  "revision": "2026-12-15-au-128-komorebi",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2840,6 +2840,13 @@
       "status": "qualified",
       "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner 2026-12-14: 'yup, goes in'.",
       "url": "https://heyandi.bandcamp.com/album/edits-from-2022"
+    },
+    {
+      "label": "KOMOREBI (apparently self-released)",
+      "release": "KOMOREBI – KOMOREBI REMIX OF CRYSTALLIZED (SUNLIGHT, 2024)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-15: 'yup, this should go straight in'. No repeat audition.",
+      "url": "https://komorebiii.bandcamp.com/album/sunlight"
     }
   ],
   "artist_provenance": [
@@ -3712,6 +3719,12 @@
       "location": "Perth (self-declared on Bandcamp; independent corroboration pending)",
       "status": "provenance_required",
       "notes": "Fell In Luv (Jungle Edit) accepted. https://heyandi.bandcamp.com/album/edits-from-2022"
+    },
+    {
+      "name": "KOMOREBI",
+      "location": "Brisbane, Australia (artist Bandcamp; independent corroboration pending)",
+      "status": "provenance_required",
+      "notes": "Owner accepted KOMOREBI REMIX OF CRYSTALLIZED on 2026-12-15. Do not conflate with other artists of the same name. https://komorebiii.bandcamp.com/album/sunlight"
     }
   ],
   "open_tasks": [
@@ -3745,6 +3758,7 @@
     "2026-12-04: Nutcase & Papachubba Flex (1997) owner accepted Falling Inside and Flex as jungle (Flex strongest); Floating Inside contextual jungle-flavoured D&B. Stop track-by-track exploration; independently establish duo's Australian activity/provenance before Australian artist allocation. Best Effort remains contextual as a label.",
     "Post-PR49 listening: Subjoi Count It Off excluded; MADARASI Counting revision contextual; DJ TR!P Pearl Orange Lamborghini Murciélago excluded; Wolf Asylum Electric Jungle excluded; Buddy J Francis Underwater Jungle qualified. Verify Buddy release metadata and geographic provenance; no repeat auditions.",
     "2026-12-10 session close: SLACK 1NE HARD rejected; firebrandboy jungle 3000 qualified (artist provenance open); Ahm Call qualified (Anterograde); LYCANDOPE ACID EDGE rejected; Rave 9 Static Structures remix contextual; Static Structures Strange Tales received positive comparison, explicit jungle verdict still unresolved; Guyver Race Through Hell qualified. No repeat auditions. Hedonist Under Control historically contextual, do not present Hedonist as a fresh artist without prior-history check.",
-    "2026-12-14 batch: nine owner verdicts (seven accepted, two rejected), no repeat auditions. Resolve Ouput and Andi independent geography; Tursio Australian qualifying activity; Blueski identity and production role; Azifm chronology/canonical country; Keep Close associated roster. firebrandboy UK and Buddy J Francis Adelaide self-reported profiles recovered. History reconciliation limited to current conversation and existing ledger; exact earlier dates not invented."
+    "2026-12-14 batch: nine owner verdicts (seven accepted, two rejected), no repeat auditions. Resolve Ouput and Andi independent geography; Tursio Australian qualifying activity; Blueski identity and production role; Azifm chronology/canonical country; Keep Close associated roster. firebrandboy UK and Buddy J Francis Adelaide self-reported profiles recovered. History reconciliation limited to current conversation and existing ledger; exact earlier dates not invented.",
+    "KOMOREBI: verify Brisbane scene activity independently of artist Bandcamp. Musical qualification established; no repeat audition."
   ]
 }
