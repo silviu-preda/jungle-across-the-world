@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-15-au-128-komorebi",
+  "revision": "2026-12-15-au-129-sk-simeon",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2847,6 +2847,12 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-15: 'yup, this should go straight in'. No repeat audition.",
       "url": "https://komorebiii.bandcamp.com/album/sunlight"
+    },
+    {
+      "label": "SK Simeon (apparently self-released; imprint unverified)",
+      "release": "SK Simeon – Zinamu (Jungle) Ft Unsoundbwoy (2026)",
+      "status": "excluded",
+      "verdict": "Owner: 'has insertions of rushed amen, but this is reggae dub'. The overall track is reggae dub, not jungle; no repeat audition. Does not affect Unsoundbwoy's existing qualification."
     }
   ],
   "artist_provenance": [
@@ -3725,6 +3731,12 @@
       "location": "Brisbane, Australia (artist Bandcamp; independent corroboration pending)",
       "status": "provenance_required",
       "notes": "Owner accepted KOMOREBI REMIX OF CRYSTALLIZED on 2026-12-15. Do not conflate with other artists of the same name. https://komorebiii.bandcamp.com/album/sunlight"
+    },
+    {
+      "name": "SK Simeon",
+      "location": "Gold Coast / previously Melbourne (reported in earlier research)",
+      "status": "excluded",
+      "notes": "Zinamu (Jungle) Ft Unsoundbwoy rejected as reggae dub with rushed Amen insertions. No qualifying evidence from this audition; not a blanket catalogue verdict."
     }
   ],
   "open_tasks": [
