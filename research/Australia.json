@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-15-au-129-sk-simeon",
+  "revision": "2026-12-15-au-130-lexamphetamine",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2853,6 +2853,12 @@
       "release": "SK Simeon – Zinamu (Jungle) Ft Unsoundbwoy (2026)",
       "status": "excluded",
       "verdict": "Owner: 'has insertions of rushed amen, but this is reggae dub'. The overall track is reggae dub, not jungle; no repeat audition. Does not affect Unsoundbwoy's existing qualification."
+    },
+    {
+      "label": "Lexamphetamine (apparently self-released; imprint unverified)",
+      "release": "Lexamphetamine – jungle massive (LEXAHOLISM, 2025)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-15: 'this is noise'. Not jungle. No repeat audition."
     }
   ],
   "artist_provenance": [
@@ -3737,6 +3743,12 @@
       "location": "Gold Coast / previously Melbourne (reported in earlier research)",
       "status": "excluded",
       "notes": "Zinamu (Jungle) Ft Unsoundbwoy rejected as reggae dub with rushed Amen insertions. No qualifying evidence from this audition; not a blanket catalogue verdict."
+    },
+    {
+      "name": "Lexamphetamine",
+      "location": "Hobart, Tasmania (earlier research; source corroboration not recorded here)",
+      "status": "excluded",
+      "notes": "jungle massive rejected as noise; no qualifying jungle evidence from this audition, not a blanket catalogue verdict."
     }
   ],
   "open_tasks": [
