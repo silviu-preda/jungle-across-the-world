@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-15-au-130-lexamphetamine",
+  "revision": "2026-12-15-au-131-poynt-too",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2859,6 +2859,12 @@
       "release": "Lexamphetamine – jungle massive (LEXAHOLISM, 2025)",
       "status": "excluded",
       "verdict": "Owner 2026-12-15: 'this is noise'. Not jungle. No repeat audition."
+    },
+    {
+      "label": "Jungle Tings Audio (label geography unresolved)",
+      "release": "Poynt Too – Ready To Talk (2024)",
+      "status": "qualified",
+      "verdict": "Owner: 'yup, works!' Accepted as jungle. No repeat audition."
     }
   ],
   "artist_provenance": [
@@ -3749,6 +3755,12 @@
       "location": "Hobart, Tasmania (earlier research; source corroboration not recorded here)",
       "status": "excluded",
       "notes": "jungle massive rejected as noise; no qualifying jungle evidence from this audition, not a blanket catalogue verdict."
+    },
+    {
+      "name": "Poynt Too",
+      "location": "Australia (label bio reported in earlier research; city and independent scene corroboration pending)",
+      "status": "provenance_required",
+      "notes": "Ready To Talk accepted as jungle. Resolve Australian activity separately from label geography."
     }
   ],
   "open_tasks": [
@@ -3783,6 +3795,7 @@
     "Post-PR49 listening: Subjoi Count It Off excluded; MADARASI Counting revision contextual; DJ TR!P Pearl Orange Lamborghini Murciélago excluded; Wolf Asylum Electric Jungle excluded; Buddy J Francis Underwater Jungle qualified. Verify Buddy release metadata and geographic provenance; no repeat auditions.",
     "2026-12-10 session close: SLACK 1NE HARD rejected; firebrandboy jungle 3000 qualified (artist provenance open); Ahm Call qualified (Anterograde); LYCANDOPE ACID EDGE rejected; Rave 9 Static Structures remix contextual; Static Structures Strange Tales received positive comparison, explicit jungle verdict still unresolved; Guyver Race Through Hell qualified. No repeat auditions. Hedonist Under Control historically contextual, do not present Hedonist as a fresh artist without prior-history check.",
     "2026-12-14 batch: nine owner verdicts (seven accepted, two rejected), no repeat auditions. Resolve Ouput and Andi independent geography; Tursio Australian qualifying activity; Blueski identity and production role; Azifm chronology/canonical country; Keep Close associated roster. firebrandboy UK and Buddy J Francis Adelaide self-reported profiles recovered. History reconciliation limited to current conversation and existing ledger; exact earlier dates not invented.",
-    "KOMOREBI: verify Brisbane scene activity independently of artist Bandcamp. Musical qualification established; no repeat audition."
+    "KOMOREBI: verify Brisbane scene activity independently of artist Bandcamp. Musical qualification established; no repeat audition.",
+    "Poynt Too: corroborate Australian scene and city; verify Jungle Tings Audio operating country and release source. No repeat audition."
   ]
 }
