@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-16-au-133-verzanski",
+  "revision": "2026-12-16-au-134-verzanski-contextual",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2878,7 +2878,7 @@
       "label": "Verzanski (self-released; imprint unverified)",
       "release": "Verzanski – Pentagram (666, 2026)",
       "status": "contextual",
-      "verdict": "Owner describes heavy metal guitars and chopped Amens together, uncertain genre verdict; agreed contextual pending further listening.",
+      "verdict": "Owner describes heavy metal guitars and chopped Amens together, uncertain genre verdict; agreed contextual pending further listening. Follow-up owner assessment: 'yeah, we'll keep it contextual; it's not really jungle underneath'. Final contextual disposition for the material investigated; precise individual follow-up track verdicts not specified.",
       "url": "https://verzanski.bandcamp.com/album/666"
     }
   ],
@@ -3787,7 +3787,7 @@
       "name": "Verzanski / Josh Van Looy",
       "location": "Adelaide, South Australia",
       "status": "contextual",
-      "notes": "Pentagram contextual metal/jungle crossover pending follow-up. Artist profile https://verzanski.bandcamp.com/ and independent SA producer coverage https://thenotemag.squarespace.com/news/beats-round-up-april-2025"
+      "notes": "Pentagram contextual metal/jungle crossover. Following further catalogue assessment, owner confirmed contextual disposition: not really jungle underneath. No qualifying evidence established; no further immediate auditions. Artist profile https://verzanski.bandcamp.com/ and independent SA producer coverage https://thenotemag.squarespace.com/news/beats-round-up-april-2025"
     }
   ],
   "open_tasks": [
@@ -3825,6 +3825,6 @@
     "KOMOREBI: verify Brisbane scene activity independently of artist Bandcamp. Musical qualification established; no repeat audition.",
     "Poynt Too: Tasmania base corroborated via December 2025 JDNB interview; precise city open. Jungle Tings Audio US origin documented; no repeat auditions.",
     "2026-12-16 batch: KOMOREBI, Poynt Too and Mastervibe accepted; SK Simeon and Lexamphetamine rejected. Mastervibe Australia activity corroborated, precise city and UK/Australia canonical placement open. KOMOREBI independent scene corroboration remains open. No repeat auditions.",
-    "Verzanski: Pentagram contextual; assess other tracks on 666 to resolve jungle qualification. Do not reassign Pentagram."
+    "Verzanski: follow-up resolved as contextual; no qualifying evidence. Do not reassign Pentagram or the suggested 666 follow-up tracks merely to recover individual verdicts; exact track-level follow-up scope unspecified."
   ]
 }
