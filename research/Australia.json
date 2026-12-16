@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-16-au-137-sky-eater",
+  "revision": "2026-12-16-au-138-lungz",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2898,6 +2898,18 @@
       "release": "Sky Eater – The Seed (Pyrocumulus, 2019)",
       "status": "qualified",
       "verdict": "Owner 2026-12-16 confirmed jungle rhythmic backbone: 'it actually does; and the vocals go well on top; some of that heavy dub sound is also present; v good find, goes in'. Accepted vocal jungle/dub fusion; no repeat audition."
+    },
+    {
+      "label": "Good Street Records (UK; foreign label)",
+      "release": "Lungz – Higher Levels (Higher Levels, 2018)",
+      "status": "contextual",
+      "verdict": "Owner: 'not much' in response to how much jungle survives the footwork influence. Insufficient jungle evidence; no repeat audition."
+    },
+    {
+      "label": "Tytanium Armour Recordings (UK; foreign label)",
+      "release": "Skru & Vince Rollin – Souljah Amenizm (2025)",
+      "status": "listening_required",
+      "verdict": "Audition deferred by agreement with owner until Australian production activity is established; not heard or rejected."
     }
   ],
   "artist_provenance": [
@@ -3818,6 +3830,18 @@
       "location": "Byron Bay, NSW (earlier research; independent corroboration not yet recorded in ledger)",
       "status": "provenance_required",
       "notes": "The Seed accepted as vocal jungle/dub fusion. Duo qualified musically; corroborate Australian production activity and membership before curated allocation; do not infer separate solo jungle qualifications."
+    },
+    {
+      "name": "Lungz",
+      "location": "Perth, Western Australia (2015 release biography reported in earlier research; source not yet recorded in ledger)",
+      "status": "contextual",
+      "notes": "Higher Levels (2018) has insufficient jungle influence according to owner. No qualifying jungle established from this audition."
+    },
+    {
+      "name": "Vince Rollin",
+      "location": "Northern Tasmania (artist biography reported; precise production chronology unresolved)",
+      "status": "provenance_required",
+      "notes": "Australian residence and scene activity reported, but location of production of Souljah Amenizm not established. Owner agreed to defer audition; no musical verdict."
     }
   ],
   "open_tasks": [
@@ -3856,6 +3880,7 @@
     "Poynt Too: Tasmania base corroborated via December 2025 JDNB interview; precise city open. Jungle Tings Audio US origin documented; no repeat auditions.",
     "2026-12-16 batch: KOMOREBI, Poynt Too and Mastervibe accepted; SK Simeon and Lexamphetamine rejected. Mastervibe Australia activity corroborated, precise city and UK/Australia canonical placement open. KOMOREBI independent scene corroboration remains open. No repeat auditions.",
     "Verzanski: follow-up resolved as contextual; no qualifying evidence. Do not reassign Pentagram or the suggested 666 follow-up tracks merely to recover individual verdicts; exact track-level follow-up scope unspecified.",
-    "Sky Eater: independently corroborate Byron Bay production activity, duo credits and release link. The Seed accepted; no repeat audition."
+    "Sky Eater: independently corroborate Byron Bay production activity, duo credits and release link. The Seed accepted; no repeat audition.",
+    "Vince Rollin: establish qualifying Australian production chronology before reassigning Souljah Amenizm; residence and performance alone insufficient."
   ]
 }
