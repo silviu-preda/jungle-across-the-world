@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-16-au-136-wtp-verdict-detail",
+  "revision": "2026-12-16-au-137-sky-eater",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2892,6 +2892,12 @@
       "release": "WTP – Genesis (Duality LP, PCLTD11, 2026)",
       "status": "excluded",
       "verdict": "Owner 2026-12-16 rejected the jungle classification: 'then mixmag australia does not understand jungle'. Published genre description does not override owner listening; no repeat audition. Owner further characterized the sound as Jean-Michel Jarre-like ('this is a jm jarre sound')."
+    },
+    {
+      "label": "Sky Eater (apparently self-released; imprint unverified)",
+      "release": "Sky Eater – The Seed (Pyrocumulus, 2019)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-16 confirmed jungle rhythmic backbone: 'it actually does; and the vocals go well on top; some of that heavy dub sound is also present; v good find, goes in'. Accepted vocal jungle/dub fusion; no repeat audition."
     }
   ],
   "artist_provenance": [
@@ -3806,6 +3812,12 @@
       "location": "Melbourne (release credits reported in prior research)",
       "status": "excluded",
       "notes": "Genesis rejected as jungle; no qualifying evidence from this audition, not a blanket catalogue verdict."
+    },
+    {
+      "name": "Sky Eater / Chelsea McNelliey & Tom Kelly",
+      "location": "Byron Bay, NSW (earlier research; independent corroboration not yet recorded in ledger)",
+      "status": "provenance_required",
+      "notes": "The Seed accepted as vocal jungle/dub fusion. Duo qualified musically; corroborate Australian production activity and membership before curated allocation; do not infer separate solo jungle qualifications."
     }
   ],
   "open_tasks": [
@@ -3843,6 +3855,7 @@
     "KOMOREBI: verify Brisbane scene activity independently of artist Bandcamp. Musical qualification established; no repeat audition.",
     "Poynt Too: Tasmania base corroborated via December 2025 JDNB interview; precise city open. Jungle Tings Audio US origin documented; no repeat auditions.",
     "2026-12-16 batch: KOMOREBI, Poynt Too and Mastervibe accepted; SK Simeon and Lexamphetamine rejected. Mastervibe Australia activity corroborated, precise city and UK/Australia canonical placement open. KOMOREBI independent scene corroboration remains open. No repeat auditions.",
-    "Verzanski: follow-up resolved as contextual; no qualifying evidence. Do not reassign Pentagram or the suggested 666 follow-up tracks merely to recover individual verdicts; exact track-level follow-up scope unspecified."
+    "Verzanski: follow-up resolved as contextual; no qualifying evidence. Do not reassign Pentagram or the suggested 666 follow-up tracks merely to recover individual verdicts; exact track-level follow-up scope unspecified.",
+    "Sky Eater: independently corroborate Byron Bay production activity, duo credits and release link. The Seed accepted; no repeat audition."
   ]
 }
