@@ -607,6 +607,11 @@ Ross Fader has established Sydney rave/breakbeat-scene activity. *Watashi No Mam
 - **heartholder — Sydney/Eora:** Jazz-infused jungle through accepted *Skim* (Jazzclub EP, 2025). [Release](https://heartholder.bandcamp.com/album/jazzclub) · [Sydney radio interview](https://www.fbi.radio/programs/up-for-it/episodes/up-for-it-25th-april-2025).
 - **Xenura — Adelaide:** Accepted *NEED U NOW* (2023), featuring Blueski. [Release](https://xenura.bandcamp.com/track/need-u-now) · [ABC profile](https://www.abc.net.au/triplejunearthed/artist/xenura). Blueski's production role and precise provenance remain open; a feature credit alone does not establish independent production qualification.
 
+### Additional Australian artists — December 2026 follow-up
+
+- **Poynt Too — Tasmania:** *Ready To Talk* (2024) accepted by the owner. A [JDNB interview dated 19 December 2025](https://www.jungledrumandbass.co.uk/post/jdnb-interviews) establishes his Australian production activity and Tasmania base at that date. He has DJed since the mid-1990s and reports producing for about ten years by 2025. [Release](https://poynttoo.bandcamp.com/album/ready-to-talk). [Jungle Tings Audio](https://jungletingsaudio.bandcamp.com/) identifies itself as a US imprint; no Australian label allocation.
+- **DJ Mastervibe — Australia since 2008, UK origin:** *ALLRITE!!* (2024) accepted as jungle/DnB fusion. [Artist catalogue](https://djmastervibe.bandcamp.com/), [migration chronology](https://www.mixcloud.com/Mastervibedj/), [independent artist listing](https://amajunglist.com/artists/Mastervibe), [Australian event evidence](https://themusic.com.au/gigs/origins-part-iii-at-the-presynct/U8PZCzqDDF4). City and canonical multi-country placement remain open.
+
 ## Context and footnotes
 
 These entries matter to the surrounding ecosystem, but they are intentionally not presented as peers of the core labels above.
