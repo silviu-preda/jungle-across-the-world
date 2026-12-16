@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-16-au-132-session-wrap",
+  "revision": "2026-12-16-au-133-verzanski",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2873,6 +2873,13 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-16: 'yes; it's a jungle/dnb fusion, but works'. Accepted crossover; no repeat audition.",
       "url": "https://djmastervibe.bandcamp.com/"
+    },
+    {
+      "label": "Verzanski (self-released; imprint unverified)",
+      "release": "Verzanski – Pentagram (666, 2026)",
+      "status": "contextual",
+      "verdict": "Owner describes heavy metal guitars and chopped Amens together, uncertain genre verdict; agreed contextual pending further listening.",
+      "url": "https://verzanski.bandcamp.com/album/666"
     }
   ],
   "artist_provenance": [
@@ -3775,6 +3782,12 @@
       "location": "Australia since 2008 (UK origin; city not verified)",
       "status": "qualified",
       "notes": "Owner accepted ALLRITE!! (2024) as jungle/DnB fusion. Artist's Mixcloud describes moving to Australia in 2008 (https://www.mixcloud.com/Mastervibedj/); Australia-based Bandcamp lists 2024 work (https://djmastervibe.bandcamp.com/); independent AmaJunglist artist profile corroborates Australian residence (https://amajunglist.com/artists/Mastervibe); Australian event evidence https://themusic.com.au/gigs/origins-part-iii-at-the-presynct/U8PZCzqDDF4. Precise production city and canonical multi-country placement open."
+    },
+    {
+      "name": "Verzanski / Josh Van Looy",
+      "location": "Adelaide, South Australia",
+      "status": "contextual",
+      "notes": "Pentagram contextual metal/jungle crossover pending follow-up. Artist profile https://verzanski.bandcamp.com/ and independent SA producer coverage https://thenotemag.squarespace.com/news/beats-round-up-april-2025"
     }
   ],
   "open_tasks": [
@@ -3811,6 +3824,7 @@
     "2026-12-14 batch: nine owner verdicts (seven accepted, two rejected), no repeat auditions. Resolve Ouput and Andi independent geography; Tursio Australian qualifying activity; Blueski identity and production role; Azifm chronology/canonical country; Keep Close associated roster. firebrandboy UK and Buddy J Francis Adelaide self-reported profiles recovered. History reconciliation limited to current conversation and existing ledger; exact earlier dates not invented.",
     "KOMOREBI: verify Brisbane scene activity independently of artist Bandcamp. Musical qualification established; no repeat audition.",
     "Poynt Too: Tasmania base corroborated via December 2025 JDNB interview; precise city open. Jungle Tings Audio US origin documented; no repeat auditions.",
-    "2026-12-16 batch: KOMOREBI, Poynt Too and Mastervibe accepted; SK Simeon and Lexamphetamine rejected. Mastervibe Australia activity corroborated, precise city and UK/Australia canonical placement open. KOMOREBI independent scene corroboration remains open. No repeat auditions."
+    "2026-12-16 batch: KOMOREBI, Poynt Too and Mastervibe accepted; SK Simeon and Lexamphetamine rejected. Mastervibe Australia activity corroborated, precise city and UK/Australia canonical placement open. KOMOREBI independent scene corroboration remains open. No repeat auditions.",
+    "Verzanski: Pentagram contextual; assess other tracks on 666 to resolve jungle qualification. Do not reassign Pentagram."
   ]
 }
