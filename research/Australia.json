@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-16-au-134-verzanski-contextual",
+  "revision": "2026-12-16-au-135-wtp",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -859,6 +859,12 @@
       "status": "qualified",
       "detail": "Azifm lost (2024) explicitly accepted. Local scene operation supported by Melbourne event listing and RA artist profile; associated roster review remains open.",
       "url": "https://keepcloserecs.bandcamp.com/track/lost"
+    },
+    {
+      "name": "Paper-Cuts Limited / Paper-Cuts",
+      "city": "Melbourne (reported in prior research)",
+      "status": "contextual",
+      "detail": "WTP Genesis rejected despite Mixmag Australia jungle description; no qualifying evidence yet. Explore other artists if stronger leads emerge."
     }
   ],
   "listening": [
@@ -2880,6 +2886,12 @@
       "status": "contextual",
       "verdict": "Owner describes heavy metal guitars and chopped Amens together, uncertain genre verdict; agreed contextual pending further listening. Follow-up owner assessment: 'yeah, we'll keep it contextual; it's not really jungle underneath'. Final contextual disposition for the material investigated; precise individual follow-up track verdicts not specified.",
       "url": "https://verzanski.bandcamp.com/album/666"
+    },
+    {
+      "label": "Paper-Cuts Limited",
+      "release": "WTP – Genesis (Duality LP, PCLTD11, 2026)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-16 rejected the jungle classification: 'then mixmag australia does not understand jungle'. Published genre description does not override owner listening; no repeat audition."
     }
   ],
   "artist_provenance": [
@@ -3788,6 +3800,12 @@
       "location": "Adelaide, South Australia",
       "status": "contextual",
       "notes": "Pentagram contextual metal/jungle crossover. Following further catalogue assessment, owner confirmed contextual disposition: not really jungle underneath. No qualifying evidence established; no further immediate auditions. Artist profile https://verzanski.bandcamp.com/ and independent SA producer coverage https://thenotemag.squarespace.com/news/beats-round-up-april-2025"
+    },
+    {
+      "name": "WTP / Work The Peripherals / Miles McEldowney",
+      "location": "Melbourne (release credits reported in prior research)",
+      "status": "excluded",
+      "notes": "Genesis rejected as jungle; no qualifying evidence from this audition, not a blanket catalogue verdict."
     }
   ],
   "open_tasks": [
