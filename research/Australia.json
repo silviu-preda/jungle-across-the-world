@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-15-au-131-poynt-too",
+  "revision": "2026-12-16-au-132-session-wrap",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2861,10 +2861,18 @@
       "verdict": "Owner 2026-12-15: 'this is noise'. Not jungle. No repeat audition."
     },
     {
-      "label": "Jungle Tings Audio (label geography unresolved)",
+      "label": "Jungle Tings Audio (US; foreign label)",
       "release": "Poynt Too – Ready To Talk (2024)",
       "status": "qualified",
-      "verdict": "Owner: 'yup, works!' Accepted as jungle. No repeat audition."
+      "verdict": "Owner: 'yup, works!' Accepted as jungle. No repeat audition.",
+      "url": "https://poynttoo.bandcamp.com/album/ready-to-talk"
+    },
+    {
+      "label": "DJ Mastervibe (apparently self-released; distinct imprint unverified)",
+      "release": "DJ Mastervibe – ALLRITE!! NEW JUNGLE/DNB 2024",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-16: 'yes; it's a jungle/dnb fusion, but works'. Accepted crossover; no repeat audition.",
+      "url": "https://djmastervibe.bandcamp.com/"
     }
   ],
   "artist_provenance": [
@@ -3758,9 +3766,15 @@
     },
     {
       "name": "Poynt Too",
-      "location": "Australia (label bio reported in earlier research; city and independent scene corroboration pending)",
-      "status": "provenance_required",
-      "notes": "Ready To Talk accepted as jungle. Resolve Australian activity separately from label geography."
+      "location": "Tasmania (as of December 2025); previously elsewhere in Australia; city not verified",
+      "status": "qualified",
+      "notes": "Ready To Talk (2024) accepted. JDNB interview 19 December 2025 establishes Australian production and Tasmania base: https://www.jungledrumandbass.co.uk/post/jdnb-interviews . Release https://poynttoo.bandcamp.com/album/ready-to-talk . Jungle Tings Audio identifies itself as US label founded by US-based Bill & Ed: https://jungletingsaudio.bandcamp.com/ . Do not allocate label to Australia."
+    },
+    {
+      "name": "DJ Mastervibe / Mastervibe",
+      "location": "Australia since 2008 (UK origin; city not verified)",
+      "status": "qualified",
+      "notes": "Owner accepted ALLRITE!! (2024) as jungle/DnB fusion. Artist's Mixcloud describes moving to Australia in 2008 (https://www.mixcloud.com/Mastervibedj/); Australia-based Bandcamp lists 2024 work (https://djmastervibe.bandcamp.com/); independent AmaJunglist artist profile corroborates Australian residence (https://amajunglist.com/artists/Mastervibe); Australian event evidence https://themusic.com.au/gigs/origins-part-iii-at-the-presynct/U8PZCzqDDF4. Precise production city and canonical multi-country placement open."
     }
   ],
   "open_tasks": [
@@ -3796,6 +3810,7 @@
     "2026-12-10 session close: SLACK 1NE HARD rejected; firebrandboy jungle 3000 qualified (artist provenance open); Ahm Call qualified (Anterograde); LYCANDOPE ACID EDGE rejected; Rave 9 Static Structures remix contextual; Static Structures Strange Tales received positive comparison, explicit jungle verdict still unresolved; Guyver Race Through Hell qualified. No repeat auditions. Hedonist Under Control historically contextual, do not present Hedonist as a fresh artist without prior-history check.",
     "2026-12-14 batch: nine owner verdicts (seven accepted, two rejected), no repeat auditions. Resolve Ouput and Andi independent geography; Tursio Australian qualifying activity; Blueski identity and production role; Azifm chronology/canonical country; Keep Close associated roster. firebrandboy UK and Buddy J Francis Adelaide self-reported profiles recovered. History reconciliation limited to current conversation and existing ledger; exact earlier dates not invented.",
     "KOMOREBI: verify Brisbane scene activity independently of artist Bandcamp. Musical qualification established; no repeat audition.",
-    "Poynt Too: corroborate Australian scene and city; verify Jungle Tings Audio operating country and release source. No repeat audition."
+    "Poynt Too: Tasmania base corroborated via December 2025 JDNB interview; precise city open. Jungle Tings Audio US origin documented; no repeat auditions.",
+    "2026-12-16 batch: KOMOREBI, Poynt Too and Mastervibe accepted; SK Simeon and Lexamphetamine rejected. Mastervibe Australia activity corroborated, precise city and UK/Australia canonical placement open. KOMOREBI independent scene corroboration remains open. No repeat auditions."
   ]
 }
