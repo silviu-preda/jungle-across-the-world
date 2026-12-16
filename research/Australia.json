@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-16-au-135-wtp",
+  "revision": "2026-12-16-au-136-wtp-verdict-detail",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2891,7 +2891,7 @@
       "label": "Paper-Cuts Limited",
       "release": "WTP – Genesis (Duality LP, PCLTD11, 2026)",
       "status": "excluded",
-      "verdict": "Owner 2026-12-16 rejected the jungle classification: 'then mixmag australia does not understand jungle'. Published genre description does not override owner listening; no repeat audition."
+      "verdict": "Owner 2026-12-16 rejected the jungle classification: 'then mixmag australia does not understand jungle'. Published genre description does not override owner listening; no repeat audition. Owner further characterized the sound as Jean-Michel Jarre-like ('this is a jm jarre sound')."
     }
   ],
   "artist_provenance": [
