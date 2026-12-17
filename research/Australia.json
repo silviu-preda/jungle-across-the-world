@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-17-au-143-foura",
+  "revision": "2026-12-17-au-144-ritual",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2965,6 +2965,13 @@
       "status": "excluded",
       "verdict": "Owner 2026-12-17: 'this sounds like chase & status' balaclava; it's not jungle'. DnB/grime crossover rather than jungle; no repeat audition.",
       "url": "https://itsfoura.bandcamp.com/album/rudeboy-feat-subten-ghs"
+    },
+    {
+      "label": "JungleXpeditions (Canada; foreign label)",
+      "release": "Ritual – Whip Dem (feat. Spikey Tee) (JXR10, 2009; Nos Rego Sonitus, 2020 remaster, listed as Whip Them)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-17: 'but it's not jungle, this is DnB'. Owner separately praised the compilation overall and named 16AJ, Twinhooker, RCola, Tester, MIR Crew, HoT and JBostron; that praise is not a track-level qualification for Ritual or an Australian allocation for the other artists. No repeat of Whip Dem.",
+      "url": "https://junglexpeditions.bandcamp.com/album/nos-rego-sonitus"
     }
   ],
   "artist_provenance": [
@@ -3927,6 +3934,12 @@
       "location": "Melbourne, Victoria",
       "status": "excluded",
       "notes": "Rudeboy rejected as not jungle; no qualifying material established. Australian scene and earlier Lotus Moonchild alias independently corroborated by Beat Magazine (https://beat.com.au/beats-by-beat-fouras-feel-good-set-celebrates-the-resilience-of-the-electronic-community/) and The Music (https://themusic.com.au/reviews/listen-foura-my-truth/7In0_uHg4-I/29-07-20). FOURA credited as producer; guest UK MCs do not acquire Australian allocation."
+    },
+    {
+      "name": "Ritual / Lefroy Verghese / Tape2Tape",
+      "location": "Sydney, NSW (documented local activity since late 1990s)",
+      "status": "contextual",
+      "notes": "Whip Dem rejected as DnB, not jungle. Sydney activity and Tape2Tape alias confirmed by Inna Riddim (https://innariddim.bandcamp.com/album/dub-skies-send-for-the-new-gun); identity and historical local activity corroborated by The Music (https://themusic.com.au/features/the-secret-history-of-3d-world-magazine/kbEvhYSHhok/26-04-24) and 2010 release announcement (https://www.dogsonacid.com/threads/5-new-vinyl-releases-courtesy-of-junglex.661482/). No qualifying jungle evidence from this audition; other specific historically documented productions remain possible leads."
     }
   ],
   "open_tasks": [
