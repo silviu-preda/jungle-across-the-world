@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-17-au-140-aphir",
+  "revision": "2026-12-17-au-141-spirit-level",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -872,6 +872,13 @@
       "status": "contextual",
       "detail": "Marks of Provenance VI track 3, Romaeo – Good To Look At (Aphir Remix), rejected as not jungle despite Utility Fog's description. No qualifying label evidence established from this audition. Explore other roster leads if stronger concrete evidence is found.",
       "url": "https://provenance.bandcamp.com/album/marks-of-provenance-vi"
+    },
+    {
+      "name": "Spirit Level",
+      "city": "Melbourne, Victoria",
+      "status": "qualified",
+      "detail": "Melbourne artist-run label founded in late 2014 by Tim Shiel and Wally de Backer (Gotye); confirmed by label's site (https://spiritlevel.com/about-us/). Druidz (2023) owner-qualified as crossover. Representative evidence establishes narrow qualification; screen associated roster before closing.",
+      "url": "https://spiritlevelco.bandcamp.com/"
     }
   ],
   "listening": [
@@ -2930,6 +2937,13 @@
       "status": "excluded",
       "verdict": "Owner 2026-12-17: 'it's a great track, but not jungle'. Positive quality judgment does not qualify the track as jungle; no repeat audition.",
       "url": "https://provenance.bandcamp.com/album/marks-of-provenance-vi"
+    },
+    {
+      "label": "Spirit Level",
+      "release": "nickname & Tim Shiel – Druidz (2023)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-17: 'i'd put it in; it goes well with our broad spec for jungle'. Accepted as jungle/hardcore crossover under porous boundary; no repeat audition.",
+      "url": "https://timshiel.bandcamp.com/track/druidz"
     }
   ],
   "artist_provenance": [
@@ -3874,6 +3888,12 @@
       "location": "Melbourne, Victoria (working in Melbourne since 2013; originally Canberra)",
       "status": "excluded",
       "notes": "Good To Look At (Aphir Remix) rejected as not jungle. Australian artist provenance corroborated by SAE interview (https://sae.edu.au/insights/becki-whitton-knows-that-girls-in-music-rock/) and Cyclic Defrost (https://www.cyclicdefrost.com/2023/06/cyclic-selects-aphir/). No judgment on Romaeo's original or other productions."
+    },
+    {
+      "name": "Tim Shiel",
+      "location": "Melbourne, Victoria",
+      "status": "qualified",
+      "notes": "Owner accepted co-credited Druidz (2023), a substantial reworking of Shiel's Jacked Druids by already-qualified nickname. Qualifies through collaboration, not an inference of solo jungle catalogue. Both producers linked to Melbourne by Inverted Audio (https://inverted-audio.com/premiere-nickname-tim-shiel-druidz/); Shiel also co-founded the locally operating Spirit Level label."
     }
   ],
   "open_tasks": [
@@ -3913,6 +3933,7 @@
     "2026-12-16 batch: KOMOREBI, Poynt Too and Mastervibe accepted; SK Simeon and Lexamphetamine rejected. Mastervibe Australia activity corroborated, precise city and UK/Australia canonical placement open. KOMOREBI independent scene corroboration remains open. No repeat auditions.",
     "Verzanski: follow-up resolved as contextual; no qualifying evidence. Do not reassign Pentagram or the suggested 666 follow-up tracks merely to recover individual verdicts; exact track-level follow-up scope unspecified.",
     "Sky Eater: independently corroborate Byron Bay production activity, duo credits and release link. The Seed accepted; no repeat audition.",
-    "Vince Rollin: establish qualifying Australian production chronology before reassigning Souljah Amenizm; residence and performance alone insufficient."
+    "Vince Rollin: establish qualifying Australian production chronology before reassigning Souljah Amenizm; residence and performance alone insufficient.",
+    "Spirit Level: owner-qualified nickname & Tim Shiel – Druidz; explore associated roster for specific qualifying leads before closing label. No repeat audition, and do not infer Gotye's jungle qualification from co-founding label."
   ]
 }
