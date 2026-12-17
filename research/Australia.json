@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-17-au-141-spirit-level",
+  "revision": "2026-12-17-au-142-sig-nu-gris",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2944,6 +2944,13 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-17: 'i'd put it in; it goes well with our broad spec for jungle'. Accepted as jungle/hardcore crossover under porous boundary; no repeat audition.",
       "url": "https://timshiel.bandcamp.com/track/druidz"
+    },
+    {
+      "label": "Spirit Level",
+      "release": "Sig Nu Gris – Chanced Overarch (Threshold, 2022)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-17: 'yeah, description is accurate, not jungle'. Experimental rave/IDM/breakbeat description accepted; track does not qualify as jungle. No repeat audition.",
+      "url": "https://signugris.bandcamp.com/album/threshold"
     }
   ],
   "artist_provenance": [
@@ -3894,6 +3901,12 @@
       "location": "Melbourne, Victoria",
       "status": "qualified",
       "notes": "Owner accepted co-credited Druidz (2023), a substantial reworking of Shiel's Jacked Druids by already-qualified nickname. Qualifies through collaboration, not an inference of solo jungle catalogue. Both producers linked to Melbourne by Inverted Audio (https://inverted-audio.com/premiere-nickname-tim-shiel-druidz/); Shiel also co-founded the locally operating Spirit Level label."
+    },
+    {
+      "name": "Sig Nu Gris / Erin Hyde",
+      "location": "Melbourne, Victoria",
+      "status": "excluded",
+      "notes": "Chanced Overarch does not qualify as jungle; no qualifying evidence established from this audition. Melbourne provenance and album production during local lockdowns independently established by Inverted Audio (https://inverted-audio.com/premiere-sig-nu-gris-phenotypic-flam/) and KEXP (https://kexp.org/read/2021/3/22/midnight-perfect-world-sig-nu-gris/). This does not disqualify Spirit Level."
     }
   ],
   "open_tasks": [
