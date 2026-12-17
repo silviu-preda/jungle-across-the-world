@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-17-au-142-sig-nu-gris",
+  "revision": "2026-12-17-au-143-foura",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -879,6 +879,13 @@
       "status": "qualified",
       "detail": "Melbourne artist-run label founded in late 2014 by Tim Shiel and Wally de Backer (Gotye); confirmed by label's site (https://spiritlevel.com/about-us/). Druidz (2023) owner-qualified as crossover. Representative evidence establishes narrow qualification; screen associated roster before closing.",
       "url": "https://spiritlevelco.bandcamp.com/"
+    },
+    {
+      "name": "NLV Records",
+      "city": "Sydney, NSW",
+      "status": "contextual",
+      "detail": "Founded in 2015 by Nina Las Vegas / Nina Agzarian. Sydney operation corroborated by Bandcamp Daily (https://daily.bandcamp.com/label-profile/nlv-records-label-profile). FOURA's Rudeboy rejected as DnB/grime crossover; no qualifying jungle evidence from this audition. Further roster leads may be investigated if supported by specific evidence.",
+      "url": "https://nlvrecords.bandcamp.com/"
     }
   ],
   "listening": [
@@ -2951,6 +2958,13 @@
       "status": "excluded",
       "verdict": "Owner 2026-12-17: 'yeah, description is accurate, not jungle'. Experimental rave/IDM/breakbeat description accepted; track does not qualify as jungle. No repeat audition.",
       "url": "https://signugris.bandcamp.com/album/threshold"
+    },
+    {
+      "label": "NLV Records",
+      "release": "FOURA – Rudeboy (feat. Subten & GHS) (2024)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-17: 'this sounds like chase & status' balaclava; it's not jungle'. DnB/grime crossover rather than jungle; no repeat audition.",
+      "url": "https://itsfoura.bandcamp.com/album/rudeboy-feat-subten-ghs"
     }
   ],
   "artist_provenance": [
@@ -3907,6 +3921,12 @@
       "location": "Melbourne, Victoria",
       "status": "excluded",
       "notes": "Chanced Overarch does not qualify as jungle; no qualifying evidence established from this audition. Melbourne provenance and album production during local lockdowns independently established by Inverted Audio (https://inverted-audio.com/premiere-sig-nu-gris-phenotypic-flam/) and KEXP (https://kexp.org/read/2021/3/22/midnight-perfect-world-sig-nu-gris/). This does not disqualify Spirit Level."
+    },
+    {
+      "name": "FOURA / Lotus Moonchild",
+      "location": "Melbourne, Victoria",
+      "status": "excluded",
+      "notes": "Rudeboy rejected as not jungle; no qualifying material established. Australian scene and earlier Lotus Moonchild alias independently corroborated by Beat Magazine (https://beat.com.au/beats-by-beat-fouras-feel-good-set-celebrates-the-resilience-of-the-electronic-community/) and The Music (https://themusic.com.au/reviews/listen-foura-my-truth/7In0_uHg4-I/29-07-20). FOURA credited as producer; guest UK MCs do not acquire Australian allocation."
     }
   ],
   "open_tasks": [
