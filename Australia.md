@@ -262,6 +262,15 @@ Club Moss and **Henri O. R. Asar / Harrison Rae** are included through **[Transi
 
 ### Melbourne
 
+#### Spirit Level — Melbourne / Naarm
+
+**Relevant activity:** Founded in late 2014; qualifying release in 2023.  
+**Role:** Qualifying crossover label.
+
+Spirit Level is a Melbourne-based artist-run label co-founded by Tim Shiel and Wally de Backer (Gotye). The owner accepted **nickname & Tim Shiel – *Druidz*** (12 April 2023) under the project's broad jungle boundary on 17 December 2026. This establishes a jungle/hardcore crossover connection for the label and a qualifying collaborative credit for **Tim Shiel**, independently identified as a Melbourne producer. The track is a substantial reworking of Shiel's earlier *Jacked Druids* by already-qualified nickname; this is not evidence of an otherwise independently qualified solo jungle catalogue for Shiel, nor of jungle production by Gotye. Further roster investigation remains open.
+
+Sources: [Spirit Level's operating history](https://spiritlevel.com/about-us/); [release](https://timshiel.bandcamp.com/track/druidz); [Inverted Audio premiere and production context](https://inverted-audio.com/premiere-nickname-tim-shiel-druidz/).
+
 #### File Explorer — Melbourne jungle/hip-hop crossover
 
 **Documented qualifying activity:** *Good Life (Jungle Remix)* (date to establish)  
