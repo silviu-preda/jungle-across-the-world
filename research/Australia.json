@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-16-au-138-lungz",
+  "revision": "2026-12-17-au-139-hollywood-real-thoughts",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2910,6 +2910,12 @@
       "release": "Skru & Vince Rollin – Souljah Amenizm (2025)",
       "status": "listening_required",
       "verdict": "Audition deferred by agreement with owner until Australian production activity is established; not heard or rejected."
+    },
+    {
+      "label": "Hollywood Real Thoughts (apparently self-released; imprint unverified)",
+      "release": "Hollywood Real Thoughts – USERS (2025)",
+      "status": "contextual",
+      "verdict": "Owner 2026-12-17: 'yeah, it's a bit of breaks scattered here and there, maybe sidenote'. Contextual side note; no convincing jungle qualification established; no repeat audition."
     }
   ],
   "artist_provenance": [
@@ -3842,6 +3848,12 @@
       "location": "Northern Tasmania (artist biography reported; precise production chronology unresolved)",
       "status": "provenance_required",
       "notes": "Australian residence and scene activity reported, but location of production of Souljah Amenizm not established. Owner agreed to defer audition; no musical verdict."
+    },
+    {
+      "name": "Hollywood Real Thoughts / Dermot Seller",
+      "location": "Melbourne, Victoria (Beat Magazine and Triple J Unearthed reported in earlier research)",
+      "status": "contextual",
+      "notes": "USERS contains scattered breaks according to owner; contextual only. No qualifying jungle established from this audition."
     }
   ],
   "open_tasks": [
