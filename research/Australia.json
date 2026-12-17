@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-17-au-139-hollywood-real-thoughts",
+  "revision": "2026-12-17-au-140-aphir",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -865,6 +865,13 @@
       "city": "Melbourne (reported in prior research)",
       "status": "contextual",
       "detail": "WTP Genesis rejected despite Mixmag Australia jungle description; no qualifying evidence yet. Explore other artists if stronger leads emerge."
+    },
+    {
+      "name": "Provenance Records / Provenance Collective",
+      "city": "Australia (Melbourne collective catalogue launch; roster spans several cities)",
+      "status": "contextual",
+      "detail": "Marks of Provenance VI track 3, Romaeo – Good To Look At (Aphir Remix), rejected as not jungle despite Utility Fog's description. No qualifying label evidence established from this audition. Explore other roster leads if stronger concrete evidence is found.",
+      "url": "https://provenance.bandcamp.com/album/marks-of-provenance-vi"
     }
   ],
   "listening": [
@@ -2916,6 +2923,13 @@
       "release": "Hollywood Real Thoughts – USERS (2025)",
       "status": "contextual",
       "verdict": "Owner 2026-12-17: 'yeah, it's a bit of breaks scattered here and there, maybe sidenote'. Contextual side note; no convincing jungle qualification established; no repeat audition."
+    },
+    {
+      "label": "Provenance Records / Provenance Collective",
+      "release": "Romaeo – Good To Look At (Aphir Remix) (Marks of Provenance VI, 2023)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-17: 'it's a great track, but not jungle'. Positive quality judgment does not qualify the track as jungle; no repeat audition.",
+      "url": "https://provenance.bandcamp.com/album/marks-of-provenance-vi"
     }
   ],
   "artist_provenance": [
@@ -3854,6 +3868,12 @@
       "location": "Melbourne, Victoria (Beat Magazine and Triple J Unearthed reported in earlier research)",
       "status": "contextual",
       "notes": "USERS contains scattered breaks according to owner; contextual only. No qualifying jungle established from this audition."
+    },
+    {
+      "name": "Aphir / Becki Whitton",
+      "location": "Melbourne, Victoria (working in Melbourne since 2013; originally Canberra)",
+      "status": "excluded",
+      "notes": "Good To Look At (Aphir Remix) rejected as not jungle. Australian artist provenance corroborated by SAE interview (https://sae.edu.au/insights/becki-whitton-knows-that-girls-in-music-rock/) and Cyclic Defrost (https://www.cyclicdefrost.com/2023/06/cyclic-selects-aphir/). No judgment on Romaeo's original or other productions."
     }
   ],
   "open_tasks": [
