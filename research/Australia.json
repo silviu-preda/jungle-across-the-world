@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-18-au-145-mark-pritchard",
+  "revision": "2026-12-18-au-146-sig-nu-gris",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2979,6 +2979,13 @@
       "status": "qualified",
       "verdict": "Owner 2026-12-18: 'a bit monotone, but there's no denying the jungle is there'. Footwork/dancehall crossover with qualifying jungle passages; no repeat audition needed.",
       "url": "https://markpritchard.bandcamp.com/track/make-a-livin"
+    },
+    {
+      "label": "Spirit Level",
+      "release": "Sig Nu Gris – To Un-know (2019)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-18: 'regardless of how good this sounds, it's not jungle'. Earlier single examined separately after Chanced Overarch rejection; ambient/breakbeat crossover does not qualify despite contemporary reviews describing jungle influence. No repeat audition.",
+      "url": "https://signugris.bandcamp.com/track/to-un-know"
     }
   ],
   "artist_provenance": [
@@ -3934,7 +3941,7 @@
       "name": "Sig Nu Gris / Erin Hyde",
       "location": "Melbourne, Victoria",
       "status": "excluded",
-      "notes": "Chanced Overarch does not qualify as jungle; no qualifying evidence established from this audition. Melbourne provenance and album production during local lockdowns independently established by Inverted Audio (https://inverted-audio.com/premiere-sig-nu-gris-phenotypic-flam/) and KEXP (https://kexp.org/read/2021/3/22/midnight-perfect-world-sig-nu-gris/). This does not disqualify Spirit Level."
+      "notes": "Chanced Overarch does not qualify as jungle; no qualifying evidence established from this audition. Melbourne provenance and album production during local lockdowns independently established by Inverted Audio (https://inverted-audio.com/premiere-sig-nu-gris-phenotypic-flam/) and KEXP (https://kexp.org/read/2021/3/22/midnight-perfect-world-sig-nu-gris/). This does not disqualify Spirit Level. To Un-know (2019) also rejected by owner on 2026-12-18 despite positive quality assessment; no qualifying material from either audition. Do not revisit without materially stronger evidence."
     },
     {
       "name": "FOURA / Lotus Moonchild",
