@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-17-au-144-ritual",
+  "revision": "2026-12-18-au-145-mark-pritchard",
   "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
@@ -2972,6 +2972,13 @@
       "status": "excluded",
       "verdict": "Owner 2026-12-17: 'but it's not jungle, this is DnB'. Owner separately praised the compilation overall and named 16AJ, Twinhooker, RCola, Tester, MIR Crew, HoT and JBostron; that praise is not a track-level qualification for Ritual or an Australian allocation for the other artists. No repeat of Whip Dem.",
       "url": "https://junglexpeditions.bandcamp.com/album/nos-rego-sonitus"
+    },
+    {
+      "label": "Warp Records (UK; foreign label)",
+      "release": "Mark Pritchard – Make A Livin’ (title track, 2013)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-18: 'a bit monotone, but there's no denying the jungle is there'. Footwork/dancehall crossover with qualifying jungle passages; no repeat audition needed.",
+      "url": "https://markpritchard.bandcamp.com/track/make-a-livin"
     }
   ],
   "artist_provenance": [
@@ -3940,6 +3947,12 @@
       "location": "Sydney, NSW (documented local activity since late 1990s)",
       "status": "contextual",
       "notes": "Whip Dem rejected as DnB, not jungle. Sydney activity and Tape2Tape alias confirmed by Inna Riddim (https://innariddim.bandcamp.com/album/dub-skies-send-for-the-new-gun); identity and historical local activity corroborated by The Music (https://themusic.com.au/features/the-secret-history-of-3d-world-magazine/kbEvhYSHhok/26-04-24) and 2010 release announcement (https://www.dogsonacid.com/threads/5-new-vinyl-releases-courtesy-of-junglex.661482/). No qualifying jungle evidence from this audition; other specific historically documented productions remain possible leads."
+    },
+    {
+      "name": "Mark Pritchard / Harmonic 313 / Troubleman / Link / N.Y. Connection (also member of Africa HiTech, Global Communication, Harmonic 33, Jedi Knights, Reload, Use of Weapons)",
+      "location": "Sydney, NSW (British-born; Australian studio and Sydney base documented in 2013)",
+      "status": "qualified",
+      "notes": "Make A Livin’ accepted. Contemporary SPIN interview conducted from his Australian studio (https://www.spinmagazine.com/2013/08/articles-mark-pritchard-lock-off-warp-records-ep-premiere/); FACT interview confirms Sydney base (https://www.factmag.com/2013/07/12/ghosts-in-the-machines-mark-pritchard-on-retiring-his-aliases-and-rediscovering-160bpm/); Cyclic Defrost review documents the track's jungle passage (https://www.cyclicdefrost.com/2013/10/mark-pritchard-make-a-livin-warp/). Warp is a UK label, not an Australian imprint. Collaborative aliases are identified for deduplication, not separately qualified in Australia by this solo track. Canonical Australia/UK placement remains open pending UK research."
     }
   ],
   "open_tasks": [
@@ -3980,6 +3993,7 @@
     "Verzanski: follow-up resolved as contextual; no qualifying evidence. Do not reassign Pentagram or the suggested 666 follow-up tracks merely to recover individual verdicts; exact track-level follow-up scope unspecified.",
     "Sky Eater: independently corroborate Byron Bay production activity, duo credits and release link. The Seed accepted; no repeat audition.",
     "Vince Rollin: establish qualifying Australian production chronology before reassigning Souljah Amenizm; residence and performance alone insufficient.",
-    "Spirit Level: owner-qualified nickname & Tim Shiel – Druidz; explore associated roster for specific qualifying leads before closing label. No repeat audition, and do not infer Gotye's jungle qualification from co-founding label."
+    "Spirit Level: owner-qualified nickname & Tim Shiel – Druidz; explore associated roster for specific qualifying leads before closing label. No repeat audition, and do not infer Gotye's jungle qualification from co-founding label.",
+    "Mark Pritchard: Australian jungle qualification established in 2013. UK/Australia canonical placement to resolve during UK research; no repeat audition or separate artist qualification for collaborative aliases based on this solo release."
   ]
 }
