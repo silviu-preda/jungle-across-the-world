@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "country": "Australia",
-  "revision": "2026-12-10-au-126-session-wrap",
-  "source_base_commit": "55967941f216bd50185203435a7d91b18ea0a9cc",
+  "revision": "2026-12-18-au-146-sig-nu-gris",
+  "source_base_commit": "a359ac0d5db7b9fd32039d817d336c5cfec40693",
   "authoritative_path": "research/Australia.json",
   "project_copy": "Convenience attachment only. Compare revision and refresh from GitHub; no automatic synchronization.",
   "rules": "Owner listening prevails over tags. Keep artist and label geography separate. Never reassign already completed listening on the basis of an unrecovered track verdict.",
@@ -852,6 +852,40 @@
       "status": "contextual",
       "detail": "Rule Perty Rave 9 (Static Structures Remix) contextual (slow); Static Structures Strange Tales favourably received but no explicit jungle verdict, pending firm genre qualification.",
       "url": "https://weirddancemusic.bandcamp.com/album/weird-dance-music-vol-2"
+    },
+    {
+      "name": "Keep Close",
+      "city": "Melbourne",
+      "status": "qualified",
+      "detail": "Azifm lost (2024) explicitly accepted. Local scene operation supported by Melbourne event listing and RA artist profile; associated roster review remains open.",
+      "url": "https://keepcloserecs.bandcamp.com/track/lost"
+    },
+    {
+      "name": "Paper-Cuts Limited / Paper-Cuts",
+      "city": "Melbourne (reported in prior research)",
+      "status": "contextual",
+      "detail": "WTP Genesis rejected despite Mixmag Australia jungle description; no qualifying evidence yet. Explore other artists if stronger leads emerge."
+    },
+    {
+      "name": "Provenance Records / Provenance Collective",
+      "city": "Australia (Melbourne collective catalogue launch; roster spans several cities)",
+      "status": "contextual",
+      "detail": "Marks of Provenance VI track 3, Romaeo – Good To Look At (Aphir Remix), rejected as not jungle despite Utility Fog's description. No qualifying label evidence established from this audition. Explore other roster leads if stronger concrete evidence is found.",
+      "url": "https://provenance.bandcamp.com/album/marks-of-provenance-vi"
+    },
+    {
+      "name": "Spirit Level",
+      "city": "Melbourne, Victoria",
+      "status": "qualified",
+      "detail": "Melbourne artist-run label founded in late 2014 by Tim Shiel and Wally de Backer (Gotye); confirmed by label's site (https://spiritlevel.com/about-us/). Druidz (2023) owner-qualified as crossover. Representative evidence establishes narrow qualification; screen associated roster before closing.",
+      "url": "https://spiritlevelco.bandcamp.com/"
+    },
+    {
+      "name": "NLV Records",
+      "city": "Sydney, NSW",
+      "status": "contextual",
+      "detail": "Founded in 2015 by Nina Las Vegas / Nina Agzarian. Sydney operation corroborated by Bandcamp Daily (https://daily.bandcamp.com/label-profile/nlv-records-label-profile). FOURA's Rudeboy rejected as DnB/grime crossover; no qualifying jungle evidence from this audition. Further roster leads may be investigated if supported by specific evidence.",
+      "url": "https://nlvrecords.bandcamp.com/"
     }
   ],
   "listening": [
@@ -2770,6 +2804,188 @@
       "release": "Guyver – Race Through Hell (FIST14 Death 2 Darkness EP, 1998)",
       "status": "qualified",
       "verdict": "Owner 2026-12-10: 'yes, this is a proper jungle tune'. Direct qualification for Guyver as Australian-scene artist on Bloody Fist."
+    },
+    {
+      "label": "Zorrovian (self-released)",
+      "release": "Zorrovian – Pictobreaks (Lost and Found, 2025)",
+      "status": "excluded",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'this is at the speed of FSOL, not exactly jungle'. Track rejected; subsequent Whiplash acceptance supersedes artist-level exclusion only.",
+      "url": "https://zorrovian.bandcamp.com/album/lost-and-found"
+    },
+    {
+      "label": "Zorrovian (self-released)",
+      "release": "Zorrovian – Whiplash (Lost and Found, 2025)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'whiplash is actually qualifying!' No repeat audition.",
+      "url": "https://zorrovian.bandcamp.com/album/lost-and-found"
+    },
+    {
+      "label": "Ouput (self-released; distinct imprint unverified)",
+      "release": "Ouput – Nuff Ruff (OUP001, 2025)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'yup, goes straight in'.",
+      "url": "https://ouput-music.bandcamp.com/track/nuff-ruff"
+    },
+    {
+      "label": "Keep Close (Melbourne)",
+      "release": "Azifm – lost (Keep Close 001, 2024)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'oh, what a fab find!!!!! yes yes!' Qualifies artist and label; artist location assessed separately.",
+      "url": "https://keepcloserecs.bandcamp.com/track/lost"
+    },
+    {
+      "label": "IsGwan (self-released)",
+      "release": "IsGwan – On a Ragga Tip Dub (2023)",
+      "status": "excluded",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'ukg'. Not jungle.",
+      "url": "https://isgwan.bandcamp.com/track/on-a-ragga-tip-dub"
+    },
+    {
+      "label": "heartholder (self-released)",
+      "release": "heartholder – Skim (Jazzclub, 2025 EP; track already circulating in 2024)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'yup, let's put it in'. Jazz/jungle fusion.",
+      "url": "https://heartholder.bandcamp.com/album/jazzclub"
+    },
+    {
+      "label": "Twilight (UK)",
+      "release": "Haste & Tursio – Wanna Be (TWILIGHT004 Collabs Vol. 1, 2025)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'oh yes, anthem flav! this is straight in'. Tursio Australian origin reported but based in Manchester; local production activity unresolved.",
+      "url": "https://mrhaste.bandcamp.com/album/twilight-004-collabs-vol-1"
+    },
+    {
+      "label": "Xenura (self-released)",
+      "release": "Xenura – NEED U NOW (feat. Blueski, 2023)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner: 'yep, totally qualifying, let's put it in and continue'. Track accepted; featured artist's production role not established.",
+      "url": "https://xenura.bandcamp.com/track/need-u-now"
+    },
+    {
+      "label": "Andi (self-released; distinct imprint unverified)",
+      "release": "Andi – Fell In Luv (Jungle Edit) (EDITS FROM 2022)",
+      "status": "qualified",
+      "verdict": "Session 2026-12-11–14 (individual date not always recoverable). Owner 2026-12-14: 'yup, goes in'.",
+      "url": "https://heyandi.bandcamp.com/album/edits-from-2022"
+    },
+    {
+      "label": "KOMOREBI (apparently self-released)",
+      "release": "KOMOREBI – KOMOREBI REMIX OF CRYSTALLIZED (SUNLIGHT, 2024)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-15: 'yup, this should go straight in'. No repeat audition.",
+      "url": "https://komorebiii.bandcamp.com/album/sunlight"
+    },
+    {
+      "label": "SK Simeon (apparently self-released; imprint unverified)",
+      "release": "SK Simeon – Zinamu (Jungle) Ft Unsoundbwoy (2026)",
+      "status": "excluded",
+      "verdict": "Owner: 'has insertions of rushed amen, but this is reggae dub'. The overall track is reggae dub, not jungle; no repeat audition. Does not affect Unsoundbwoy's existing qualification."
+    },
+    {
+      "label": "Lexamphetamine (apparently self-released; imprint unverified)",
+      "release": "Lexamphetamine – jungle massive (LEXAHOLISM, 2025)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-15: 'this is noise'. Not jungle. No repeat audition."
+    },
+    {
+      "label": "Jungle Tings Audio (US; foreign label)",
+      "release": "Poynt Too – Ready To Talk (2024)",
+      "status": "qualified",
+      "verdict": "Owner: 'yup, works!' Accepted as jungle. No repeat audition.",
+      "url": "https://poynttoo.bandcamp.com/album/ready-to-talk"
+    },
+    {
+      "label": "DJ Mastervibe (apparently self-released; distinct imprint unverified)",
+      "release": "DJ Mastervibe – ALLRITE!! NEW JUNGLE/DNB 2024",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-16: 'yes; it's a jungle/dnb fusion, but works'. Accepted crossover; no repeat audition.",
+      "url": "https://djmastervibe.bandcamp.com/"
+    },
+    {
+      "label": "Verzanski (self-released; imprint unverified)",
+      "release": "Verzanski – Pentagram (666, 2026)",
+      "status": "contextual",
+      "verdict": "Owner describes heavy metal guitars and chopped Amens together, uncertain genre verdict; agreed contextual pending further listening. Follow-up owner assessment: 'yeah, we'll keep it contextual; it's not really jungle underneath'. Final contextual disposition for the material investigated; precise individual follow-up track verdicts not specified.",
+      "url": "https://verzanski.bandcamp.com/album/666"
+    },
+    {
+      "label": "Paper-Cuts Limited",
+      "release": "WTP – Genesis (Duality LP, PCLTD11, 2026)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-16 rejected the jungle classification: 'then mixmag australia does not understand jungle'. Published genre description does not override owner listening; no repeat audition. Owner further characterized the sound as Jean-Michel Jarre-like ('this is a jm jarre sound')."
+    },
+    {
+      "label": "Sky Eater (apparently self-released; imprint unverified)",
+      "release": "Sky Eater – The Seed (Pyrocumulus, 2019)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-16 confirmed jungle rhythmic backbone: 'it actually does; and the vocals go well on top; some of that heavy dub sound is also present; v good find, goes in'. Accepted vocal jungle/dub fusion; no repeat audition."
+    },
+    {
+      "label": "Good Street Records (UK; foreign label)",
+      "release": "Lungz – Higher Levels (Higher Levels, 2018)",
+      "status": "contextual",
+      "verdict": "Owner: 'not much' in response to how much jungle survives the footwork influence. Insufficient jungle evidence; no repeat audition."
+    },
+    {
+      "label": "Tytanium Armour Recordings (UK; foreign label)",
+      "release": "Skru & Vince Rollin – Souljah Amenizm (2025)",
+      "status": "listening_required",
+      "verdict": "Audition deferred by agreement with owner until Australian production activity is established; not heard or rejected."
+    },
+    {
+      "label": "Hollywood Real Thoughts (apparently self-released; imprint unverified)",
+      "release": "Hollywood Real Thoughts – USERS (2025)",
+      "status": "contextual",
+      "verdict": "Owner 2026-12-17: 'yeah, it's a bit of breaks scattered here and there, maybe sidenote'. Contextual side note; no convincing jungle qualification established; no repeat audition."
+    },
+    {
+      "label": "Provenance Records / Provenance Collective",
+      "release": "Romaeo – Good To Look At (Aphir Remix) (Marks of Provenance VI, 2023)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-17: 'it's a great track, but not jungle'. Positive quality judgment does not qualify the track as jungle; no repeat audition.",
+      "url": "https://provenance.bandcamp.com/album/marks-of-provenance-vi"
+    },
+    {
+      "label": "Spirit Level",
+      "release": "nickname & Tim Shiel – Druidz (2023)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-17: 'i'd put it in; it goes well with our broad spec for jungle'. Accepted as jungle/hardcore crossover under porous boundary; no repeat audition.",
+      "url": "https://timshiel.bandcamp.com/track/druidz"
+    },
+    {
+      "label": "Spirit Level",
+      "release": "Sig Nu Gris – Chanced Overarch (Threshold, 2022)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-17: 'yeah, description is accurate, not jungle'. Experimental rave/IDM/breakbeat description accepted; track does not qualify as jungle. No repeat audition.",
+      "url": "https://signugris.bandcamp.com/album/threshold"
+    },
+    {
+      "label": "NLV Records",
+      "release": "FOURA – Rudeboy (feat. Subten & GHS) (2024)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-17: 'this sounds like chase & status' balaclava; it's not jungle'. DnB/grime crossover rather than jungle; no repeat audition.",
+      "url": "https://itsfoura.bandcamp.com/album/rudeboy-feat-subten-ghs"
+    },
+    {
+      "label": "JungleXpeditions (Canada; foreign label)",
+      "release": "Ritual – Whip Dem (feat. Spikey Tee) (JXR10, 2009; Nos Rego Sonitus, 2020 remaster, listed as Whip Them)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-17: 'but it's not jungle, this is DnB'. Owner separately praised the compilation overall and named 16AJ, Twinhooker, RCola, Tester, MIR Crew, HoT and JBostron; that praise is not a track-level qualification for Ritual or an Australian allocation for the other artists. No repeat of Whip Dem.",
+      "url": "https://junglexpeditions.bandcamp.com/album/nos-rego-sonitus"
+    },
+    {
+      "label": "Warp Records (UK; foreign label)",
+      "release": "Mark Pritchard – Make A Livin’ (title track, 2013)",
+      "status": "qualified",
+      "verdict": "Owner 2026-12-18: 'a bit monotone, but there's no denying the jungle is there'. Footwork/dancehall crossover with qualifying jungle passages; no repeat audition needed.",
+      "url": "https://markpritchard.bandcamp.com/track/make-a-livin"
+    },
+    {
+      "label": "Spirit Level",
+      "release": "Sig Nu Gris – To Un-know (2019)",
+      "status": "excluded",
+      "verdict": "Owner 2026-12-18: 'regardless of how good this sounds, it's not jungle'. Earlier single examined separately after Chanced Overarch rejection; ambient/breakbeat crossover does not qualify despite contemporary reviews describing jungle influence. No repeat audition.",
+      "url": "https://signugris.bandcamp.com/track/to-un-know"
     }
   ],
   "artist_provenance": [
@@ -3549,9 +3765,9 @@
     },
     {
       "name": "Buddy J Francis",
-      "location": "Adelaide (reported; independently verify)",
+      "location": "Adelaide (artist Bandcamp)",
       "status": "qualified",
-      "notes": "Underwater Jungle qualified by owner as funky jungle. Self-released; no label inferred."
+      "notes": "Underwater Jungle accepted; Adelaide self-reported https://buddyjfrancis.bandcamp.com/ ; precise release metadata still pending."
     },
     {
       "name": "SLACK 1NE",
@@ -3561,9 +3777,9 @@
     },
     {
       "name": "firebrandboy",
-      "location": null,
-      "status": "provenance_required",
-      "notes": "Owner explicitly accepted jungle 3000 (2024) as jungle on 2026-12-07, via Sydney City Chiptune Ministries. Label is Australian; artist's own Australia-scene activity/location must be corroborated independently before country allocation."
+      "location": "UK (artist Bandcamp)",
+      "status": "qualified",
+      "notes": "jungle 3000 accepted on Sydney City Chiptune Ministries; UK self-reported location https://firebrandboy.bandcamp.com/ ; no Australian artist allocation established."
     },
     {
       "name": "Ahm / Andrew Huhtanen McEwan",
@@ -3588,6 +3804,162 @@
       "location": "Newcastle Australian scene (Bloody Fist historical association)",
       "status": "qualified",
       "notes": "Owner explicitly qualified Race Through Hell from FIST14 Death 2 Darkness EP (1998) as 'a proper jungle tune' on 2026-12-10. Historical Newcastle scene connection to be corroborated independently of label when possible."
+    },
+    {
+      "name": "Zorrovian",
+      "location": "Sunshine Coast, Queensland",
+      "status": "qualified",
+      "notes": "Whiplash accepted; Pictobreaks rejected (too slow). ABC profile: https://www.abc.net.au/triplejunearthed/artist/zorroviann"
+    },
+    {
+      "name": "Ouput",
+      "location": "Melbourne (self-reported in earlier research; independent corroboration pending)",
+      "status": "provenance_required",
+      "notes": "Nuff Ruff accepted. https://ouput-music.bandcamp.com/track/nuff-ruff"
+    },
+    {
+      "name": "Azifm / Aidan Morris",
+      "location": "Christchurch origin; Melbourne scene affiliation documented; UK base also reported",
+      "status": "qualified",
+      "notes": "lost accepted. RA lists NZ-born, Australia-based https://ra.co/dj/azifm ; Melbourne Keep Close event documented at https://www.linesapp.co/artist/azifm ; chronology and canonical multi-country placement remain open."
+    },
+    {
+      "name": "IsGwan / Isaac Walker",
+      "location": "Melbourne (earlier research)",
+      "status": "excluded",
+      "notes": "On a Ragga Tip Dub rejected as UK garage."
+    },
+    {
+      "name": "heartholder / John Troughton",
+      "location": "Sydney/Eora",
+      "status": "qualified",
+      "notes": "Skim accepted; local radio confirms Sydney production base: https://www.fbi.radio/programs/up-for-it/episodes/up-for-it-25th-april-2025"
+    },
+    {
+      "name": "Tursio / Tabby",
+      "location": "Manchester, UK; Australian origin reported",
+      "status": "provenance_required",
+      "notes": "Wanna Be accepted; Haste release notes Australia via Manchester, own profile Manchester. Australian qualifying activity not established. https://tursio.bandcamp.com/ ; https://mrhaste.bandcamp.com/album/twilight-004-collabs-vol-1"
+    },
+    {
+      "name": "Xenura",
+      "location": "Adelaide (ABC Unearthed profile)",
+      "status": "qualified",
+      "notes": "NEED U NOW accepted. https://www.abc.net.au/triplejunearthed/artist/xenura"
+    },
+    {
+      "name": "Blueski",
+      "location": "Perth scene appearance reported; identity and production role pending",
+      "status": "provenance_required",
+      "notes": "Featured on accepted Xenura track; do not infer independent jungle production qualification from feature credit. https://www.perthedm.com.au/perth-djs/"
+    },
+    {
+      "name": "Andi",
+      "location": "Perth (self-declared on Bandcamp; independent corroboration pending)",
+      "status": "provenance_required",
+      "notes": "Fell In Luv (Jungle Edit) accepted. https://heyandi.bandcamp.com/album/edits-from-2022"
+    },
+    {
+      "name": "KOMOREBI",
+      "location": "Brisbane, Australia (artist Bandcamp; independent corroboration pending)",
+      "status": "provenance_required",
+      "notes": "Owner accepted KOMOREBI REMIX OF CRYSTALLIZED on 2026-12-15. Do not conflate with other artists of the same name. https://komorebiii.bandcamp.com/album/sunlight"
+    },
+    {
+      "name": "SK Simeon",
+      "location": "Gold Coast / previously Melbourne (reported in earlier research)",
+      "status": "excluded",
+      "notes": "Zinamu (Jungle) Ft Unsoundbwoy rejected as reggae dub with rushed Amen insertions. No qualifying evidence from this audition; not a blanket catalogue verdict."
+    },
+    {
+      "name": "Lexamphetamine",
+      "location": "Hobart, Tasmania (earlier research; source corroboration not recorded here)",
+      "status": "excluded",
+      "notes": "jungle massive rejected as noise; no qualifying jungle evidence from this audition, not a blanket catalogue verdict."
+    },
+    {
+      "name": "Poynt Too",
+      "location": "Tasmania (as of December 2025); previously elsewhere in Australia; city not verified",
+      "status": "qualified",
+      "notes": "Ready To Talk (2024) accepted. JDNB interview 19 December 2025 establishes Australian production and Tasmania base: https://www.jungledrumandbass.co.uk/post/jdnb-interviews . Release https://poynttoo.bandcamp.com/album/ready-to-talk . Jungle Tings Audio identifies itself as US label founded by US-based Bill & Ed: https://jungletingsaudio.bandcamp.com/ . Do not allocate label to Australia."
+    },
+    {
+      "name": "DJ Mastervibe / Mastervibe",
+      "location": "Australia since 2008 (UK origin; city not verified)",
+      "status": "qualified",
+      "notes": "Owner accepted ALLRITE!! (2024) as jungle/DnB fusion. Artist's Mixcloud describes moving to Australia in 2008 (https://www.mixcloud.com/Mastervibedj/); Australia-based Bandcamp lists 2024 work (https://djmastervibe.bandcamp.com/); independent AmaJunglist artist profile corroborates Australian residence (https://amajunglist.com/artists/Mastervibe); Australian event evidence https://themusic.com.au/gigs/origins-part-iii-at-the-presynct/U8PZCzqDDF4. Precise production city and canonical multi-country placement open."
+    },
+    {
+      "name": "Verzanski / Josh Van Looy",
+      "location": "Adelaide, South Australia",
+      "status": "contextual",
+      "notes": "Pentagram contextual metal/jungle crossover. Following further catalogue assessment, owner confirmed contextual disposition: not really jungle underneath. No qualifying evidence established; no further immediate auditions. Artist profile https://verzanski.bandcamp.com/ and independent SA producer coverage https://thenotemag.squarespace.com/news/beats-round-up-april-2025"
+    },
+    {
+      "name": "WTP / Work The Peripherals / Miles McEldowney",
+      "location": "Melbourne (release credits reported in prior research)",
+      "status": "excluded",
+      "notes": "Genesis rejected as jungle; no qualifying evidence from this audition, not a blanket catalogue verdict."
+    },
+    {
+      "name": "Sky Eater / Chelsea McNelliey & Tom Kelly",
+      "location": "Byron Bay, NSW (earlier research; independent corroboration not yet recorded in ledger)",
+      "status": "provenance_required",
+      "notes": "The Seed accepted as vocal jungle/dub fusion. Duo qualified musically; corroborate Australian production activity and membership before curated allocation; do not infer separate solo jungle qualifications."
+    },
+    {
+      "name": "Lungz",
+      "location": "Perth, Western Australia (2015 release biography reported in earlier research; source not yet recorded in ledger)",
+      "status": "contextual",
+      "notes": "Higher Levels (2018) has insufficient jungle influence according to owner. No qualifying jungle established from this audition."
+    },
+    {
+      "name": "Vince Rollin",
+      "location": "Northern Tasmania (artist biography reported; precise production chronology unresolved)",
+      "status": "provenance_required",
+      "notes": "Australian residence and scene activity reported, but location of production of Souljah Amenizm not established. Owner agreed to defer audition; no musical verdict."
+    },
+    {
+      "name": "Hollywood Real Thoughts / Dermot Seller",
+      "location": "Melbourne, Victoria (Beat Magazine and Triple J Unearthed reported in earlier research)",
+      "status": "contextual",
+      "notes": "USERS contains scattered breaks according to owner; contextual only. No qualifying jungle established from this audition."
+    },
+    {
+      "name": "Aphir / Becki Whitton",
+      "location": "Melbourne, Victoria (working in Melbourne since 2013; originally Canberra)",
+      "status": "excluded",
+      "notes": "Good To Look At (Aphir Remix) rejected as not jungle. Australian artist provenance corroborated by SAE interview (https://sae.edu.au/insights/becki-whitton-knows-that-girls-in-music-rock/) and Cyclic Defrost (https://www.cyclicdefrost.com/2023/06/cyclic-selects-aphir/). No judgment on Romaeo's original or other productions."
+    },
+    {
+      "name": "Tim Shiel",
+      "location": "Melbourne, Victoria",
+      "status": "qualified",
+      "notes": "Owner accepted co-credited Druidz (2023), a substantial reworking of Shiel's Jacked Druids by already-qualified nickname. Qualifies through collaboration, not an inference of solo jungle catalogue. Both producers linked to Melbourne by Inverted Audio (https://inverted-audio.com/premiere-nickname-tim-shiel-druidz/); Shiel also co-founded the locally operating Spirit Level label."
+    },
+    {
+      "name": "Sig Nu Gris / Erin Hyde",
+      "location": "Melbourne, Victoria",
+      "status": "excluded",
+      "notes": "Chanced Overarch does not qualify as jungle; no qualifying evidence established from this audition. Melbourne provenance and album production during local lockdowns independently established by Inverted Audio (https://inverted-audio.com/premiere-sig-nu-gris-phenotypic-flam/) and KEXP (https://kexp.org/read/2021/3/22/midnight-perfect-world-sig-nu-gris/). This does not disqualify Spirit Level. To Un-know (2019) also rejected by owner on 2026-12-18 despite positive quality assessment; no qualifying material from either audition. Do not revisit without materially stronger evidence."
+    },
+    {
+      "name": "FOURA / Lotus Moonchild",
+      "location": "Melbourne, Victoria",
+      "status": "excluded",
+      "notes": "Rudeboy rejected as not jungle; no qualifying material established. Australian scene and earlier Lotus Moonchild alias independently corroborated by Beat Magazine (https://beat.com.au/beats-by-beat-fouras-feel-good-set-celebrates-the-resilience-of-the-electronic-community/) and The Music (https://themusic.com.au/reviews/listen-foura-my-truth/7In0_uHg4-I/29-07-20). FOURA credited as producer; guest UK MCs do not acquire Australian allocation."
+    },
+    {
+      "name": "Ritual / Lefroy Verghese / Tape2Tape",
+      "location": "Sydney, NSW (documented local activity since late 1990s)",
+      "status": "contextual",
+      "notes": "Whip Dem rejected as DnB, not jungle. Sydney activity and Tape2Tape alias confirmed by Inna Riddim (https://innariddim.bandcamp.com/album/dub-skies-send-for-the-new-gun); identity and historical local activity corroborated by The Music (https://themusic.com.au/features/the-secret-history-of-3d-world-magazine/kbEvhYSHhok/26-04-24) and 2010 release announcement (https://www.dogsonacid.com/threads/5-new-vinyl-releases-courtesy-of-junglex.661482/). No qualifying jungle evidence from this audition; other specific historically documented productions remain possible leads."
+    },
+    {
+      "name": "Mark Pritchard / Harmonic 313 / Troubleman / Link / N.Y. Connection (also member of Africa HiTech, Global Communication, Harmonic 33, Jedi Knights, Reload, Use of Weapons)",
+      "location": "Sydney, NSW (British-born; Australian studio and Sydney base documented in 2013)",
+      "status": "qualified",
+      "notes": "Make A Livin’ accepted. Contemporary SPIN interview conducted from his Australian studio (https://www.spinmagazine.com/2013/08/articles-mark-pritchard-lock-off-warp-records-ep-premiere/); FACT interview confirms Sydney base (https://www.factmag.com/2013/07/12/ghosts-in-the-machines-mark-pritchard-on-retiring-his-aliases-and-rediscovering-160bpm/); Cyclic Defrost review documents the track's jungle passage (https://www.cyclicdefrost.com/2013/10/mark-pritchard-make-a-livin-warp/). Warp is a UK label, not an Australian imprint. Collaborative aliases are identified for deduplication, not separately qualified in Australia by this solo track. Canonical Australia/UK placement remains open pending UK research."
     }
   ],
   "open_tasks": [
@@ -3620,6 +3992,15 @@
     "2026-12-04: Static Structures / Darren Whyte (Glasgow origin, Brisbane scene) qualified via owner-accepted Dragon Break (2021, foreign Brazilian label Nice & Deadly); earlier Rub A Duck rejection stands. Artist no longer needs more listening to prove qualification.",
     "2026-12-04: Nutcase & Papachubba Flex (1997) owner accepted Falling Inside and Flex as jungle (Flex strongest); Floating Inside contextual jungle-flavoured D&B. Stop track-by-track exploration; independently establish duo's Australian activity/provenance before Australian artist allocation. Best Effort remains contextual as a label.",
     "Post-PR49 listening: Subjoi Count It Off excluded; MADARASI Counting revision contextual; DJ TR!P Pearl Orange Lamborghini Murciélago excluded; Wolf Asylum Electric Jungle excluded; Buddy J Francis Underwater Jungle qualified. Verify Buddy release metadata and geographic provenance; no repeat auditions.",
-    "2026-12-10 session close: SLACK 1NE HARD rejected; firebrandboy jungle 3000 qualified (artist provenance open); Ahm Call qualified (Anterograde); LYCANDOPE ACID EDGE rejected; Rave 9 Static Structures remix contextual; Static Structures Strange Tales received positive comparison, explicit jungle verdict still unresolved; Guyver Race Through Hell qualified. No repeat auditions. Hedonist Under Control historically contextual, do not present Hedonist as a fresh artist without prior-history check."
+    "2026-12-10 session close: SLACK 1NE HARD rejected; firebrandboy jungle 3000 qualified (artist provenance open); Ahm Call qualified (Anterograde); LYCANDOPE ACID EDGE rejected; Rave 9 Static Structures remix contextual; Static Structures Strange Tales received positive comparison, explicit jungle verdict still unresolved; Guyver Race Through Hell qualified. No repeat auditions. Hedonist Under Control historically contextual, do not present Hedonist as a fresh artist without prior-history check.",
+    "2026-12-14 batch: nine owner verdicts (seven accepted, two rejected), no repeat auditions. Resolve Ouput and Andi independent geography; Tursio Australian qualifying activity; Blueski identity and production role; Azifm chronology/canonical country; Keep Close associated roster. firebrandboy UK and Buddy J Francis Adelaide self-reported profiles recovered. History reconciliation limited to current conversation and existing ledger; exact earlier dates not invented.",
+    "KOMOREBI: verify Brisbane scene activity independently of artist Bandcamp. Musical qualification established; no repeat audition.",
+    "Poynt Too: Tasmania base corroborated via December 2025 JDNB interview; precise city open. Jungle Tings Audio US origin documented; no repeat auditions.",
+    "2026-12-16 batch: KOMOREBI, Poynt Too and Mastervibe accepted; SK Simeon and Lexamphetamine rejected. Mastervibe Australia activity corroborated, precise city and UK/Australia canonical placement open. KOMOREBI independent scene corroboration remains open. No repeat auditions.",
+    "Verzanski: follow-up resolved as contextual; no qualifying evidence. Do not reassign Pentagram or the suggested 666 follow-up tracks merely to recover individual verdicts; exact track-level follow-up scope unspecified.",
+    "Sky Eater: independently corroborate Byron Bay production activity, duo credits and release link. The Seed accepted; no repeat audition.",
+    "Vince Rollin: establish qualifying Australian production chronology before reassigning Souljah Amenizm; residence and performance alone insufficient.",
+    "Spirit Level: owner-qualified nickname & Tim Shiel – Druidz; explore associated roster for specific qualifying leads before closing label. No repeat audition, and do not infer Gotye's jungle qualification from co-founding label.",
+    "Mark Pritchard: Australian jungle qualification established in 2013. UK/Australia canonical placement to resolve during UK research; no repeat audition or separate artist qualification for collaborative aliases based on this solo release."
   ]
 }
